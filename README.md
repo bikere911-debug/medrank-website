@@ -10,6 +10,7 @@ Static marketing site for **MedRank AI** — the self-hosted healthcare hiring O
 - **Grounded AI search (`#ask`):** `assets/js/search.js` + auto-generated `assets/js/search-index.js` / `assets/data/search-index.json` answer questions from this site's content and link to the right section; shareable via `?q=`. Optional external endpoint via `aiSearchEndpoint` in `assets/js/config.js`.
 - **AI/search SEO files:** `llms.txt`, `llms-full.txt`, `robots.txt` (AI crawlers allowed), `sitemap.xml`, JSON-LD schema in `index.html` / `privacy.html` / `ownership.html`, and the IndexNow key file. These are regenerated from the HTML by the internal `website_ops/auto_seo.py` on every deploy.
 - **Intellectual property:** `ownership.html` (IP & ownership notice), `LICENSE.txt` (proprietary licence), copyright metadata/footer notices, JSON-LD `license`/`copyrightNotice`, and Glimmer watermark canary `GLIM-52-6656-2026`. © 2026–2027 MedRank AI. All rights reserved. No copying, resale, reverse engineering or competing use without written permission.
+- **SEO guides:** `guides/` contains four in-depth guides (AI ATS UK, screening cost math, NHS agency spend/agency operations, explainable candidate scoring) linked from the home page and included in sitemap, llms files and grounded AI search.
 
 ## Editing
 - **Links & contact:** edit `assets/js/config.js` (email, Cal.com/Tally URL, optional form POST endpoint).

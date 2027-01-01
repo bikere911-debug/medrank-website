@@ -33,7 +33,7 @@ URL: https://medrank-ai.deed.page/#why
 
 ### A real conversation, not a form.
 URL: https://medrank-ai.deed.page/#voice
-A real conversation, not a form.. Static question banks can't hear what a clinician actually knows. MedRank runs a voice-only, adaptive interview : it greets the candidate, acknowledges each answer and asks tailored follow-up questions — then turns the conversation into a structured profile and a transparent score.
+A real conversation, not a form.. Static question banks can't hear what a clinician actually knows. MedRank runs a voice-only, adaptive interview: it greets the candidate, acknowledges each answer and asks tailored follow-up questions — then turns the conversation into a structured profile and a transparent score.
 
 ### 4 core questions + up to 2 deep probes each
 URL: https://medrank-ai.deed.page/#voice
@@ -245,11 +245,18 @@ URL: https://medrank-ai.deed.page/#compare
 AI requirement · Any LLM/STT endpoint — or built-in fallback, no GPU required · Vendor cloud AI only · Limited or none · Vendor cloud AI only
 
 
+## Guides
+
+### Practical healthcare hiring playbooks.
+URL: https://medrank-ai.deed.page/#guides
+Guides Practical healthcare hiring playbooks. In-depth guides on healthcare ATS, screening economics, agency operations and explainable AI scoring.
+
+
 ## FAQ
 
 ### What is MedRank AI?
 URL: https://medrank-ai.deed.page/#faq
-MedRank AI is a healthcare hiring OS: it sources or imports CVs, parses them into structured candidate records, scores ATS fit, runs a voice-only adaptive AI interview that builds a structured profile, ranks the Top 10 by Final = 0.4 × ATS + 0.6 × Voice , and adds an optional CRM, client portal and candidate portal — all running on your own server.
+MedRank AI is a healthcare hiring OS: it sources or imports CVs, parses them into structured candidate records, scores ATS fit, runs a voice-only adaptive AI interview that builds a structured profile, ranks the Top 10 by Final = 0.4 × ATS + 0.6 × Voice, and adds an optional CRM, client portal and candidate portal — all running on your own server.
 
 ### How does the voice-only AI interview work?
 URL: https://medrank-ai.deed.page/#faq
@@ -257,7 +264,7 @@ Candidates get a signed link and a voice-only conversation. The AI interviewer g
 
 ### Who owns MedRank AI, and is copying it allowed?
 URL: https://medrank-ai.deed.page/#faq
-MedRank AI is proprietary software and the intellectual property of its owner — all rights reserved. Copying, reselling, reverse-engineering, redistributing or building a competing or derivative product without written permission is prohibited. Each deployment is bound to a hardware-fingerprint anti-clone licence (ML-DSA-signed when available, Ed25519/AES-256 fallback), and builds, models, data and public assets carry a Glimmer watermark (canary GLIM-52-6656-2026). Licensing enquiries: rudradevthacker@gmail.com . See IP & ownership .
+MedRank AI is proprietary software and the intellectual property of its owner — all rights reserved. Copying, reselling, reverse-engineering, redistributing or building a competing or derivative product without written permission is prohibited. Each deployment is bound to a hardware-fingerprint anti-clone licence (ML-DSA-signed when available, Ed25519/AES-256 fallback), and builds, models, data and public assets carry a Glimmer watermark (canary GLIM-52-6656-2026). Licensing enquiries: rudradevthacker@gmail.com. See IP & ownership.
 
 ### Do we need an external LLM or GPU?
 URL: https://medrank-ai.deed.page/#faq
@@ -273,7 +280,7 @@ Final = 0.4 × ATS + 0.6 × Voice. ATS scores role, registration, UK experience,
 
 ### What does it cost, and is there a commission?
 URL: https://medrank-ai.deed.page/#faq
-1-month pilot £3,999 all-in for 20 candidates. Starter £1,999/mo, Growth £3,999/mo all-in, Enterprise from £7,999/mo (annual). Onboarding £6,999 is waived for the first 10 agencies or annual prepay. There is no placement commission, no success fee and no per-interview fee . AI voice overage is £25 per completed screen, or Unlimited add-on +£1,499/mo.
+1-month pilot £3,999 all-in for 20 candidates. Starter £1,999/mo, Growth £3,999/mo all-in, Enterprise from £7,999/mo (annual). Onboarding £6,999 is waived for the first 10 agencies or annual prepay. There is no placement commission, no success fee and no per-interview fee. AI voice overage is £25 per completed screen, or Unlimited add-on +£1,499/mo.
 
 ### How fast can we go live?
 URL: https://medrank-ai.deed.page/#faq
@@ -346,11 +353,11 @@ Intellectual property · ownership · licence Our IP, protected. MedRank AI is p
 
 ### Ownership
 URL: https://medrank-ai.deed.page/ownership.html
-MedRank AI owns all right, title and interest in the MedRank AI product, brand and related materials. The product is licensed, not sold — no ownership or licence is transferred except under a separate written agreement with MedRank AI. The full proprietary licence terms are in LICENSE.txt .
+MedRank AI owns all right, title and interest in the MedRank AI product, brand and related materials. The product is licensed, not sold — no ownership or licence is transferred except under a separate written agreement with MedRank AI. The full proprietary licence terms are in LICENSE.txt.
 
 ### What is protected
 URL: https://medrank-ai.deed.page/ownership.html
-Software & architecture: the MedRank source code, ATS scoring engine, adaptive voice-interview logic, profile extraction, prompt libraries, scoring rubrics, parser, Gulf localisation module, post-quantum and anti-clone modules, APIs and database schemas. Product experience: the recruiter dashboard, candidate portal, client portal, CRM, workflows, reports and all UI/UX designs. Content & media: website copy, documentation, product film, clips, screenshots, graphics, logo, brand name and the Glimmer watermark canary GLIM-52-6656-2026 . Confidential information: non-public designs, algorithms, evaluation methods, pricing models and business information disclosed under a pilot, subscription or licence agreement.
+Software & architecture: the MedRank source code, ATS scoring engine, adaptive voice-interview logic, profile extraction, prompt libraries, scoring rubrics, parser, Gulf localisation module, post-quantum and anti-clone modules, APIs and database schemas. Product experience: the recruiter dashboard, candidate portal, client portal, CRM, workflows, reports and all UI/UX designs. Content & media: website copy, documentation, product film, clips, screenshots, graphics, logo, brand name and the Glimmer watermark canary GLIM-52-6656-2026. Confidential information: non-public designs, algorithms, evaluation methods, pricing models and business information disclosed under a pilot, subscription or licence agreement.
 
 ### Permitted use
 URL: https://medrank-ai.deed.page/ownership.html
@@ -370,7 +377,143 @@ Third-party libraries, model endpoints and trademarks remain the property of the
 
 ### Report misuse or request a licence
 URL: https://medrank-ai.deed.page/ownership.html
-For licensing, partnership, permission requests or to report unauthorised copying, contact rudradevthacker@gmail.com . We may pursue takedown, injunctive relief and damages where our rights are infringed. © 2026–2027 MedRank AI. All rights reserved. Proprietary & confidential. Owner: MedRank AI · Contact: rudradevthacker@gmail.com · Glimmer watermark canary GLIM-52-6656-2026 . Book a 20-min demo → Read the licence Privacy & AI transparency
+For licensing, partnership, permission requests or to report unauthorised copying, contact rudradevthacker@gmail.com. We may pursue takedown, injunctive relief and damages where our rights are infringed. © 2026–2027 MedRank AI. All rights reserved. Proprietary & confidential. Owner: MedRank AI · Contact: rudradevthacker@gmail.com · Glimmer watermark canary GLIM-52-6656-2026. Book a 20-min demo → Read the licence Privacy & AI transparency
+
+
+## Guide — AI ATS for healthcare recruitment in the UK.
+
+### AI ATS for healthcare recruitment in the UK.
+URL: https://medrank-ai.deed.page/guides/ai-ats-healthcare-recruitment-uk.html
+Guide · Healthcare ATS · UK AI ATS for healthcare recruitment in the UK. What a healthcare-native applicant tracking system should do in 2026 — from NMC/GMC/HCPC screening and structured CV parsing to a voice-only adaptive AI interview, explainable scores and self-hosted data control. Published 1 January 2027 · MedRank AI · IP & ownership
+
+### Why generic ATS tools struggle in healthcare
+URL: https://medrank-ai.deed.page/guides/ai-ats-healthcare-recruitment-uk.html
+Generic applicant tracking systems were built around keyword matching and corporate job families. Healthcare recruitment is different: a nurse candidate is defined by registration ( NMC ), setting and specialty, UK experience, revalidation and CPD evidence, right-to-work/visa status, salary expectations and availability. A doctor or allied health professional follows different registration rules ( GMC / HCPC ). For Gulf roles, agencies also need DHA / DOH / MOHAP / SCFHS / QCHP / NHRA licensing, DataFlow status, visa transfer/residency, Gulf experience and Emiratisation/Nitaqat or Saudi-national evidence. A generic ATS can store a CV; it rarely understands these signals. The result is a ranked list that looks precise but is built on shallow keyword matches, followed by hours of manual re-reading.
+
+### What a healthcare-native ATS should score
+URL: https://medrank-ai.deed.page/guides/ai-ats-healthcare-recruitment-uk.html
+Structured parsing: name, contact details, role (Nurse, Doctor, ANP, Midwife, Care staff/AHP), registration number, UK experience, salary band, location and source. Regulatory fit: NMC/GMC/HCPC fields for the UK, and Gulf licensing/DataFlow/visa fields when recruiting for UAE or Saudi Arabia. Explainable ATS score (0–100): role, registration, UK experience, salary band and location — every point traceable, not a black box. Funnel thresholds: for example, a score of 70+ passes ATS into voice screening; 85+ enters the shortlist band after the voice screen.
+
+### Where the voice-only adaptive interview fits
+URL: https://medrank-ai.deed.page/guides/ai-ats-healthcare-recruitment-uk.html
+Paper and keywords cannot tell you how a clinician communicates, structures evidence or explains clinical judgement. MedRank adds a voice-only adaptive AI interview. The candidate receives a signed link and speaks their answers — there is no typed answer box. The interviewer greets the candidate, asks four core questions (background & expertise, clinical evidence, compliance & CPD, aspirations & availability) and asks up to two adaptive follow-up or cross-questions per core, capped at 10 turns. The conversation is transcribed with local Whisper/faster-whisper, an OpenAI-compatible speech endpoint when configured, or a browser speech fallback. It produces per-answer scores and a structured voice profile: registration, years, specialties, named tools/frameworks, compliance evidence, availability, desired role and gaps. A human recruiter reviews the transcript and profile before any decision.
+
+### How MedRank combines ATS and voice into one ranking
+URL: https://medrank-ai.deed.page/guides/ai-ats-healthcare-recruitment-uk.html
+Final score = 0.4 × ATS + 0.6 × Voice. The voice rubric weights relevance & depth 40, specificity & evidence 30 (named tools, frameworks, numbers and situation-action-result examples), communication & clarity 20, and availability & motivation 10. Specificity beats polish: vague job-title answers score lower than concrete examples. The ranked Top 10 arrives in a recruiter dashboard with Kanban stages, candidate modals, CRM/PSL cards, client and candidate portals, CSV export and an activity ledger — all self-hosted on the agency's own server.
+
+### Security, data control and anti-clone protection
+URL: https://medrank-ai.deed.page/guides/ai-ats-healthcare-recruitment-uk.html
+Candidate data stays on your server. Candidate links are HMAC-signed; role-based login isolates admin, recruiter and client access; transcripts are recorded for the application and are not used to train AI models. Deployments use AES-256 at rest, hybrid post-quantum cryptography (ML-KEM Kyber-1024 + ML-DSA Dilithium3 when liboqs is installed, with Ed25519 + AES-256 fallback otherwise), a hardware-bound anti-clone licence and the Glimmer watermark canary GLIM-52-6656-2026. There is no facial analysis or emotion recognition.
+
+### Pricing and pilot
+URL: https://medrank-ai.deed.page/guides/ai-ats-healthcare-recruitment-uk.html
+1-month pilot: £3,999 all-in for 20 candidates; onboarding waived for the first 10 agencies. Starter: £1,999/mo — 5 seats, 300 CVs parsed/mo, 50 AI voice screens/mo, ATS + CRM. Growth: £3,999/mo all-in — 15 seats, 1,000 CVs parsed/mo, 200 AI voice screens/mo, ATS + voice interview + CRM + portals. Enterprise: from £7,999/mo annual — SSO, SLA, audit pack, unlimited fair-use voice and on-prem support. There is no placement commission, no success fee and no per-interview fee. AI voice overage is £25 per completed screen, or an Unlimited Voice add-on at +£1,499/mo.
+
+### A practical checklist for evaluating an AI ATS
+URL: https://medrank-ai.deed.page/guides/ai-ats-healthcare-recruitment-uk.html
+Can it parse and score the exact registration and experience fields your roles require? Can every score be explained with evidence from the CV and interview transcript? Is the voice interview genuinely voice-only and adaptive — or a static question form? Does candidate data stay on infrastructure you control? Are pricing and fees transparent, without placement commission or per-interview surcharges? Does it work with any model endpoint — or with no external AI at all? Book a 20-min demo → Run the ROI calculator Explainable scoring guide
+
+
+## Guide — Explainable candidate scoring for healthcare hiring.
+
+### Explainable candidate scoring for healthcare hiring.
+URL: https://medrank-ai.deed.page/guides/explainable-candidate-scoring.html
+Guide · Explainable AI · Candidate scoring Explainable candidate scoring for healthcare hiring. Why black-box screening scores create risk — and how a visible formula, per-answer evidence and a structured profile make AI shortlists auditable and defensible. Published 1 January 2027 · MedRank AI · IP & ownership
+
+### Why explainability matters in healthcare recruitment
+URL: https://medrank-ai.deed.page/guides/explainable-candidate-scoring.html
+AI screening can save time, but a ranked list nobody can explain is a liability. Recruiters need to tell a candidate or client why someone was shortlisted; clients need to defend the process; compliance teams need an audit trail. Black-box scores with no visible evidence make all three harder. MedRank's approach is deliberately transparent: one published ranking formula, a visible rubric for every voice answer, structured profile evidence and human review before any hiring decision.
+
+### The formula: Final = 0.4 × ATS + 0.6 × Voice
+URL: https://medrank-ai.deed.page/guides/explainable-candidate-scoring.html
+The ATS score (0–100) evaluates role, registration (NMC/GMC/HCPC for UK roles; plus DHA/DOH/MOHAP/SCFHS/QCHP/NHRA and DataFlow fields for Gulf roles), UK/Gulf experience, salary band and location. The voice score (0–100) evaluates the candidate's spoken answers in the adaptive interview. The voice interview carries more weight than paper because it captures clinical communication and evidence a CV cannot show. Pipeline bands are clear: 85+ shortlist, 75+ voice interview, 60+ ATS filter, below that new. Recruiters can change stages in the Kanban pipeline and send shortlisted candidates to a client from the candidate modal.
+
+### The voice rubric, itemised
+URL: https://medrank-ai.deed.page/guides/explainable-candidate-scoring.html
+Relevance & depth — 40: does the answer address the question with real clinical substance? Specificity & evidence — 30: named tools, frameworks, regulatory regimes, numbers and clear situation → action → result examples. Communication & clarity — 20: structured, calm, understandable clinical communication. Availability & motivation — 10: notice period, shift preferences, start date and what the candidate wants next. Specificity beats polish. A fluent but vague answer scores lower than a concrete example with named tools and a clear outcome. Each answer returns a score and a short signal, so the reasoning is visible per question.
+
+### The structured voice profile
+URL: https://medrank-ai.deed.page/guides/explainable-candidate-scoring.html
+The interview extracts a structured profile containing headline, registration, years of experience, specialties, evidence, tools, compliance (for example revalidation, CPD, portfolio, appraisal and mandatory training), availability, desired role, gaps and a short summary. The profile and transcript sit with the candidate record on your server; a recruiter reviews them before any decision. The voice interview is voice-only and adaptive: four core questions (background & expertise, clinical evidence, compliance & CPD, aspirations & availability) with up to two follow-up or cross-questions per core, capped at 10 turns. There is no typed answer path, and candidate links are HMAC-signed.
+
+### Human review, no facial analysis
+URL: https://medrank-ai.deed.page/guides/explainable-candidate-scoring.html
+MedRank recommends; it does not make the hiring decision. There is no facial analysis and no emotion recognition. Candidate answers are recorded and transcribed only for the job application and are not used to train AI models. Secrets stay server-side; role-based login isolates admin, recruiter and client access, and the client portal shows only that client's own data.
+
+### Auditability and security
+URL: https://medrank-ai.deed.page/guides/explainable-candidate-scoring.html
+Transcripts, profiles and scores live on your self-hosted server with AES-256 at rest. Each authorised deployment is bound to a 64-hex hardware fingerprint and an ML-DSA-signed anti-clone licence (or Ed25519 + AES-256 fallback), so copied installs fail verification. Builds, models, data and public assets carry the Glimmer watermark canary GLIM-52-6656-2026; voice transcripts carry watermark/integrity records where saved. Claims are verified by the smoke suite and browser E2E tests — and no system is claimed to be unhackable.
+
+### What to ask any AI hiring vendor
+URL: https://medrank-ai.deed.page/guides/explainable-candidate-scoring.html
+Show the exact ranking formula and weights. Show how each answer or CV criterion contributes a score. Show where candidate data is stored and whether it trains any model. Confirm whether a human reviews before decisions and whether facial/emotion analysis is used. Explain pricing: commission, per-interview fees, overage and contract terms. Book a 20-min demo → See the workflow AI ATS guide
+
+
+## Guide — NHS agency spend pressure: how agencies adapt.
+
+### NHS agency spend pressure: how agencies adapt.
+URL: https://medrank-ai.deed.page/guides/nhs-agency-spend-cuts-2026.html
+Guide · Agency operations · UK healthcare NHS agency spend pressure: how agencies adapt. Tighter healthcare recruitment budgets reward agencies that can shortlist faster, evidence compliance and prove quality to clients. A practical playbook for agency leaders in 2026 — without relying on placement commission. Published 1 January 2027 · MedRank AI · IP & ownership
+
+### Why agency margins feel tighter in 2026
+URL: https://medrank-ai.deed.page/guides/nhs-agency-spend-cuts-2026.html
+NHS trusts and care providers continue to face scrutiny over temporary staffing costs, framework rates and the speed of filling shifts. For recruitment agencies, the squeeze shows up in familiar places: more CVs for the same role, slower client responses, longer compliance checks and pressure on fees. This guide does not rely on unverified third-party statistics; check official NHS England, trust and framework publications for current figures before quoting them in your own materials. What is clear operationally is that agencies win when they make their screening step cheaper and their shortlist more credible. A recruiter spending a full day manually filtering 1,000 applications has less time to speak with nurses, manage clients or follow up placements.
+
+### 1. Cut the cost of the screening step
+URL: https://medrank-ai.deed.page/guides/nhs-agency-spend-cuts-2026.html
+A single role with 1,000 CVs can consume a full recruiter day of manual screening. MedRank compresses that into a five-step workflow: source/import, parse, ATS score, voice-only adaptive interview and ranked Top 10. The AI recommends; a human recruiter reviews the transcript, score evidence and profile before any decision. Our ROI calculator defaults show a 16× time multiplier on the screening step under clearly stated assumptions — change the inputs to your own costs before quoting a number.
+
+### 2. Make quality visible to clients
+URL: https://medrank-ai.deed.page/guides/nhs-agency-spend-cuts-2026.html
+When budgets are tight, clients want reasons to trust the shortlist. MedRank gives every candidate a transparent Final = 0.4 × ATS + 0.6 × Voice score with per-answer breakdown and evidence. The structured voice profile captures registration, years, specialties, named tools/frameworks, compliance evidence and availability; gaps are visible too. Clients can see why a candidate is in the Top 3 via their own-data-only client portal, without exposing another client's information.
+
+### 3. Remove commission and per-interview surprises
+URL: https://medrank-ai.deed.page/guides/nhs-agency-spend-cuts-2026.html
+Flat subscription pricing lets you plan cost per role: Starter £1,999/mo, Growth £3,999/mo all-in, Enterprise from £7,999/mo annual, and a 1-month pilot at £3,999 all-in for 20 candidates. Onboarding £6,999 is waived for the first 10 agencies or annual prepay. There is no placement commission, no success fee and no per-interview fee; AI voice overage is £25 per completed screen over allowance or an Unlimited add-on at +£1,499/mo. No commission means you keep the value of every placement you make.
+
+### 4. Keep candidate data on your own server
+URL: https://medrank-ai.deed.page/guides/nhs-agency-spend-cuts-2026.html
+Client and candidate data ownership is a commercial advantage as well as a compliance one. MedRank is self-hosted: candidate records, recordings, transcripts, profiles and scores stay on infrastructure you control. Candidate links are HMAC-signed; role-based login isolates admin, recruiter and client access; answers are recorded only for the application and are not used to train AI models. No facial analysis or emotion recognition is used.
+
+### 5. Show security and compliance maturity
+URL: https://medrank-ai.deed.page/guides/nhs-agency-spend-cuts-2026.html
+Healthcare buyers increasingly ask about security. MedRank pairs AES-256 at rest with hybrid post-quantum cryptography (ML-KEM Kyber-1024 + ML-DSA Dilithium3 when liboqs is installed; Ed25519 + AES-256 fallback otherwise), a hardware-bound anti-clone licence and Glimmer watermark canary GLIM-52-6656-2026. Gulf localisation adds DHA/DOH/MOHAP/SCFHS/QCHP/NHRA licensing, DataFlow, visa transfer/residency, Gulf experience and Emiratisation/Nitaqat evidence flags, plus an Arabic/RTL candidate portal and Arabic voice interview.
+
+### A 30-day response plan for agency leaders
+URL: https://medrank-ai.deed.page/guides/nhs-agency-spend-cuts-2026.html
+Week 1: measure screening hours per role, CV volume and time-to-shortlist for your top three roles. Update the ROI calculator with your numbers. Week 2: run a pilot on one role. Compare the ranked Top 10 against your manual shortlist; review voice transcripts and evidence. Week 3: review client feedback on shortlist quality and speed; test the client portal with one trusted client. Week 4: standardise the workflow, document compliance/security answers, and decide on Starter/Growth/Enterprise for your pipeline.
+
+### Practical takeaway
+URL: https://medrank-ai.deed.page/guides/nhs-agency-spend-cuts-2026.html
+Budget pressure does not change what clients want: the right clinicians, compliant and fast, with evidence. It changes how much they will pay for slow manual screening. Agencies that fix the screening bottleneck and make quality visible are better placed to keep both margins and trust — with the right tooling, not more recruiters doing the same repetitive work. Book a 20-min demo → Compare MedRank Screening cost math
+
+
+## Guide — What does it cost to screen 1,000 CVs?
+
+### What does it cost to screen 1,000 CVs?
+URL: https://medrank-ai.deed.page/guides/screen-1000-cvs-cost.html
+Guide · ROI & screening economics What does it cost to screen 1,000 CVs? The real math behind a healthcare hiring funnel — how much recruiter time a single role consumes, what that costs per month, and how a flat-subscription AI workflow compares. Illustrative assumptions, clearly stated. Published 1 January 2027 · MedRank AI · IP & ownership
+
+### The manual funnel
+URL: https://medrank-ai.deed.page/guides/screen-1000-cvs-cost.html
+A single high-volume healthcare role can attract hundreds or thousands of CVs. A recruiter manually opening, reading and shortlisting 1,000 applications is a full working day of repetitive screening — before any candidate is called, vetted or submitted to a client. Multiply that by the number of open roles per month and the screening step becomes a hidden payroll line. Most of that time goes into shallow filtering: checking registration, role, UK experience, salary band and location, then making a judgement call on clinical communication from a CV that cannot show it. A TS/ATS keyword filter reduces volume, but it misses fluency, evidence and motivation — and often produces a list nobody trusts.
+
+### The MedRank workflow
+URL: https://medrank-ai.deed.page/guides/screen-1000-cvs-cost.html
+MedRank compresses the funnel into five steps: source or import CVs, parse them into structured records, score ATS fit, run a voice-only adaptive AI interview that builds a structured profile, and rank a Top 10 by Final = 0.4 × ATS + 0.6 × Voice. Everything runs self-hosted on your server. For a role with 1,000 applications, the MedRank funnel is: 1,000 CVs parsed → 100 pass ATS → 30 voice-screened → 10 worth a call. The recruiter works the ranked shortlist and reviews transcripts before any decision; the AI recommends, it does not make the hiring decision.
+
+### The default ROI math (illustrative)
+URL: https://medrank-ai.deed.page/guides/screen-1000-cvs-cost.html
+The ROI calculator on our home page defaults to these assumptions: 16 recruiters on screening at a loaded cost of £3,000 per recruiter per month, 8 manual hours per role, 30 minutes per role with MedRank, 21 working days per month, and the Growth plan at £3,999/mo. Under those assumptions: Throughput multiplier: 8 hours → 30 minutes is a 16× time reduction on the screening step (1 recruiter does the work of 16). Cost comparison: 16 recruiters at £3,000/mo is £48,000/mo. One recruiter plus Growth at £3,999/mo is £6,999/mo — a headline saving of about £41,001/mo or £492,012/year. Conservative planning: the same calculator also shows outcomes at 8× and 5× so you can stress-test the numbers. Important: this is an illustrative model, not a guarantee. Actual savings depend on your roles, applicant volume, current screening process, salary costs and how often a recruiter uses the tool. Change the inputs in the ROI calculator to match your agency before using the output in a business case.
+
+### What you actually pay MedRank
+URL: https://medrank-ai.deed.page/guides/screen-1000-cvs-cost.html
+1-month pilot: £3,999 all-in for 20 candidates, full workflow; onboarding waived for the first 10 agencies. Starter: £1,999/mo — 5 seats, 300 CVs parsed/mo, 50 AI voice screens/mo, ATS + CRM. Growth: £3,999/mo all-in — 15 seats, 1,000 CVs parsed/mo, 200 AI voice screens/mo, ATS + voice interview + CRM + client and candidate portals. Enterprise: from £7,999/mo annual — SSO, SLA, audit/bias pack, unlimited fair-use voice (up to 2,000/mo) and on-prem support. Onboarding and deployment is £6,999 one-off, waived for the first 10 agencies or annual prepay. AI voice overage is £25 per completed screen over allowance, or an Unlimited Voice add-on at +£1,499/mo. There is no placement commission, no success fee and no per-interview fee.
+
+### How to build your own business case
+URL: https://medrank-ai.deed.page/guides/screen-1000-cvs-cost.html
+Measure your current screening hours per role and your loaded hourly recruiter cost. Count how many roles per month reach the shortlist stage. Compare the cost of hours saved against the plan fee and any voice overage. Include second-order gains: faster candidate response, better client shortlists and more interviews per recruiter day. If you want the numbers run live with your assumptions, book a 20-minute walkthrough. We will run the calculator with your inputs and show the voice-only interview, structured profile and ranked Top 10 on real data. Book a 20-min demo → Open the ROI calculator AI ATS guide
 
 ## Pricing offers (structured)
 ```json

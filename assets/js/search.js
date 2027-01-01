@@ -197,7 +197,8 @@
       var raw = scoreDoc(d, parsed);
       var kind = d.chunk.kind || "";
       var granular = kind !== "section" && kind !== "hero" && kind !== "summary";
-      return { d: d, score: raw * (granular ? 1.12 : 1) };
+      var weight = kind.indexOf("guide") === 0 ? 0.82 : (granular ? 1.12 : 1);
+      return { d: d, score: raw * weight };
     }).filter(function (x) { return x.score > 0; });
     scored.sort(function (a, b) {
       if (b.score !== a.score) return b.score - a.score;
@@ -280,7 +281,7 @@
   function safeHref(url) {
     var u = String(url || "");
     if (/^#[A-Za-z0-9_-]+$/.test(u)) return u;
-    if (/^(privacy|ownership)\.html(#[A-Za-z0-9_-]+)?$/.test(u)) return u;
+    if (/^(?:(?:privacy|ownership)\.html|guides\/[a-z0-9-]+\.html)(#[A-Za-z0-9_-]+)?$/.test(u)) return u;
     return "#top";
   }
 

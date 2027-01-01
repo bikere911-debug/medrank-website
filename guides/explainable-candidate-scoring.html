@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Explainable candidate scoring for healthcare hiring | MedRank AI</title>
+<meta name="description" content="How MedRank AI scores healthcare candidates transparently: Final = 0.4 × ATS + 0.6 × Voice, per-answer rubric, structured voice profile evidence and human review.">
+<link rel="canonical" href="https://medrank-ai.deed.page/guides/explainable-candidate-scoring.html">
+<meta name="copyright" content="© 2026–2027 MedRank AI. All rights reserved. Proprietary & confidential.">
+<link rel="license" href="../ownership.html">
+<meta name="robots" content="index,follow,max-snippet:-1">
+<meta name="theme-color" content="#04060f">
+<meta name="medrank-watermark" content="GLIM-52-6656-2026">
+<link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+<script src="../assets/js/flag.js"></script>
+<script src="../assets/js/watermark.js" defer></script>
+<link rel="stylesheet" href="../assets/css/styles.css">
+<script id="medrank-jsonld-guide" type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://medrank-ai.deed.page/guides/explainable-candidate-scoring.html#webpage",
+      "url": "https://medrank-ai.deed.page/guides/explainable-candidate-scoring.html",
+      "name": "Explainable candidate scoring for healthcare hiring | MedRank AI",
+      "description": "How MedRank AI scores healthcare candidates transparently: Final = 0.4 × ATS + 0.6 × Voice, per-answer rubric, structured voice profile evidence and human review.",
+      "isPartOf": {
+        "@id": "https://medrank-ai.deed.page/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://medrank-ai.deed.page/guides/explainable-candidate-scoring.html#breadcrumb"
+      },
+      "dateModified": "2027-01-01",
+      "inLanguage": "en",
+      "copyrightHolder": {
+        "@id": "https://medrank-ai.deed.page/#organization"
+      },
+      "copyrightNotice": "© 2026–2027 MedRank AI. All rights reserved. Proprietary & confidential.",
+      "license": "https://medrank-ai.deed.page/ownership.html"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://medrank-ai.deed.page/guides/explainable-candidate-scoring.html#article",
+      "headline": "Explainable candidate scoring for healthcare hiring.",
+      "description": "How MedRank AI scores healthcare candidates transparently: Final = 0.4 × ATS + 0.6 × Voice, per-answer rubric, structured voice profile evidence and human review.",
+      "datePublished": "2027-01-01",
+      "dateModified": "2027-01-01",
+      "author": {
+        "@id": "https://medrank-ai.deed.page/#organization"
+      },
+      "publisher": {
+        "@id": "https://medrank-ai.deed.page/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://medrank-ai.deed.page/guides/explainable-candidate-scoring.html#webpage"
+      },
+      "isPartOf": {
+        "@id": "https://medrank-ai.deed.page/#website"
+      },
+      "about": {
+        "@id": "https://medrank-ai.deed.page/#software"
+      },
+      "inLanguage": "en",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://medrank-ai.deed.page/assets/img/og-image.jpg"
+      },
+      "copyrightHolder": {
+        "@id": "https://medrank-ai.deed.page/#organization"
+      },
+      "copyrightNotice": "© 2026–2027 MedRank AI. All rights reserved. Proprietary & confidential.",
+      "license": "https://medrank-ai.deed.page/ownership.html"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://medrank-ai.deed.page/guides/explainable-candidate-scoring.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://medrank-ai.deed.page/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://medrank-ai.deed.page/#guides"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Explainable candidate scoring for healthcare hiring.",
+          "item": "https://medrank-ai.deed.page/guides/explainable-candidate-scoring.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="../index.html" aria-label="MedRank AI home">
+      <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 19V11M9.5 19V5M15 19v-7M20.5 19V8"/></svg></span>
+      <span>MedRank <span style="color:#818cf8">AI</span><small>Talent Intelligence</small></span>
+    </a>
+    <div class="nav-actions"><a class="btn btn-ghost btn-sm" href="../index.html">← Home</a><a class="btn btn-primary btn-sm" href="../index.html#demo">Book a demo →</a></div>
+  </div>
+</header>
+<main id="main">
+  <section class="page-head">
+    <div class="container">
+      <span class="eyebrow">Guide · Explainable AI · Candidate scoring</span>
+      <h1>Explainable candidate scoring <span class="grad-text">for healthcare hiring.</span></h1>
+      <p class="lead">Why black-box screening scores create risk — and how a visible formula, per-answer evidence and a structured profile make AI shortlists auditable and defensible.</p>
+      <p class="xs mut" style="margin-top:10px">Published 1 January 2027 · MedRank AI · <a href="../ownership.html">IP &amp; ownership</a></p>
+    </div>
+  </section>
+  <section class="section tight">
+    <div class="container">
+      <div class="prose">
+        <h2>Why explainability matters in healthcare recruitment</h2>
+        <p>AI screening can save time, but a ranked list nobody can explain is a liability. Recruiters need to tell a candidate or client why someone was shortlisted; clients need to defend the process; compliance teams need an audit trail. Black-box scores with no visible evidence make all three harder.</p>
+        <p>MedRank's approach is deliberately transparent: one published ranking formula, a visible rubric for every voice answer, structured profile evidence and human review before any hiring decision.</p>
+
+        <h2>The formula: Final = 0.4 × ATS + 0.6 × Voice</h2>
+        <p>The ATS score (0–100) evaluates role, registration (NMC/GMC/HCPC for UK roles; plus DHA/DOH/MOHAP/SCFHS/QCHP/NHRA and DataFlow fields for Gulf roles), UK/Gulf experience, salary band and location. The voice score (0–100) evaluates the candidate's spoken answers in the adaptive interview. The voice interview carries more weight than paper because it captures clinical communication and evidence a CV cannot show.</p>
+        <p>Pipeline bands are clear: 85+ shortlist, 75+ voice interview, 60+ ATS filter, below that new. Recruiters can change stages in the Kanban pipeline and send shortlisted candidates to a client from the candidate modal.</p>
+
+        <h2>The voice rubric, itemised</h2>
+        <ul>
+          <li><b>Relevance &amp; depth — 40:</b> does the answer address the question with real clinical substance?</li>
+          <li><b>Specificity &amp; evidence — 30:</b> named tools, frameworks, regulatory regimes, numbers and clear situation → action → result examples.</li>
+          <li><b>Communication &amp; clarity — 20:</b> structured, calm, understandable clinical communication.</li>
+          <li><b>Availability &amp; motivation — 10:</b> notice period, shift preferences, start date and what the candidate wants next.</li>
+        </ul>
+        <p>Specificity beats polish. A fluent but vague answer scores lower than a concrete example with named tools and a clear outcome. Each answer returns a score and a short signal, so the reasoning is visible per question.</p>
+
+        <h2>The structured voice profile</h2>
+        <p>The interview extracts a structured profile containing headline, registration, years of experience, specialties, evidence, tools, compliance (for example revalidation, CPD, portfolio, appraisal and mandatory training), availability, desired role, gaps and a short summary. The profile and transcript sit with the candidate record on your server; a recruiter reviews them before any decision.</p>
+        <p>The voice interview is voice-only and adaptive: four core questions (background &amp; expertise, clinical evidence, compliance &amp; CPD, aspirations &amp; availability) with up to two follow-up or cross-questions per core, capped at 10 turns. There is no typed answer path, and candidate links are HMAC-signed.</p>
+
+        <h2>Human review, no facial analysis</h2>
+        <p>MedRank recommends; it does not make the hiring decision. There is no facial analysis and no emotion recognition. Candidate answers are recorded and transcribed only for the job application and are not used to train AI models. Secrets stay server-side; role-based login isolates admin, recruiter and client access, and the client portal shows only that client's own data.</p>
+
+        <h2>Auditability and security</h2>
+        <p>Transcripts, profiles and scores live on your self-hosted server with AES-256 at rest. Each authorised deployment is bound to a 64-hex hardware fingerprint and an ML-DSA-signed anti-clone licence (or Ed25519 + AES-256 fallback), so copied installs fail verification. Builds, models, data and public assets carry the Glimmer watermark canary <code>GLIM-52-6656-2026</code>; voice transcripts carry watermark/integrity records where saved. Claims are verified by the smoke suite and browser E2E tests — and no system is claimed to be unhackable.</p>
+
+        <h2>What to ask any AI hiring vendor</h2>
+        <ul>
+          <li>Show the exact ranking formula and weights.</li>
+          <li>Show how each answer or CV criterion contributes a score.</li>
+          <li>Show where candidate data is stored and whether it trains any model.</li>
+          <li>Confirm whether a human reviews before decisions and whether facial/emotion analysis is used.</li>
+          <li>Explain pricing: commission, per-interview fees, overage and contract terms.</li>
+        </ul>
+        <div class="page-cta">
+          <a class="btn btn-primary" href="../index.html#demo">Book a 20-min demo →</a>
+          <a class="btn btn-ghost" href="../index.html#how">See the workflow</a>
+          <a class="btn btn-ghost" href="ai-ats-healthcare-recruitment-uk.html">AI ATS guide</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="container footer-bottom" style="border-top:0;margin-top:0;padding-top:0">
+    <span>© 2026–2027 MedRank AI · All rights reserved · Proprietary &amp; confidential · Glimmer watermark GLIM-52-6656-2026 · <a href="../ownership.html">IP &amp; ownership</a></span>
+    <span><a href="../index.html">Home</a> · <a href="../index.html#security">Security</a> · <a href="../index.html#compare">Compare</a></span>
+  </div>
+</footer>
+</body>
+</html>

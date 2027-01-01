@@ -14,6 +14,12 @@ Copyright: © 2026–2027 MedRank AI. All rights reserved. Proprietary & confide
 - [Privacy & AI transparency](https://medrank-ai.deed.page/privacy.html): How candidate CVs, voice recordings, transcripts and profiles are handled, stored and protected.
 - [Intellectual property & ownership](https://medrank-ai.deed.page/ownership.html): Proprietary copyright, licence terms, permitted use, anti-clone licence, Glimmer watermark and licensing contact.
 
+## Guides
+- [AI ATS for healthcare recruitment in the UK.](https://medrank-ai.deed.page/guides/ai-ats-healthcare-recruitment-uk.html): A practical 2026 guide to AI ATS for UK healthcare recruitment: NMC/GMC/HCPC scoring, voice-only adaptive interviews, explainable shortlists and self-hosted security.
+- [Explainable candidate scoring for healthcare hiring.](https://medrank-ai.deed.page/guides/explainable-candidate-scoring.html): How MedRank AI scores healthcare candidates transparently: Final = 0.4 × ATS + 0.6 × Voice, per-answer rubric, structured voice profile evidence and human review.
+- [NHS agency spend pressure: how agencies adapt.](https://medrank-ai.deed.page/guides/nhs-agency-spend-cuts-2026.html): How UK healthcare recruitment agencies can respond to NHS agency spend pressure in 2026: faster screening, explainable evidence and self-hosted AI without placement commission.
+- [What does it cost to screen 1,000 CVs?](https://medrank-ai.deed.page/guides/screen-1000-cvs-cost.html): The real math of screening 1,000 healthcare CVs in 2026: manual recruiter hours versus MedRank's 16× screening workflow, assumptions and flat subscription pricing.
+
 ## Quick facts
 - Healthcare-only hiring OS: Nurses, Doctors, ANPs, Midwives, Care staff and AHPs; registration fields NMC/GMC/HCPC.
 - Voice-only adaptive AI interview: 4 core questions + up to 2 adaptive follow-ups each (max 10 turns); no typed answer path; natural acknowledgements; structured voice profile.
@@ -42,16 +48,17 @@ Copyright: © 2026–2027 MedRank AI. All rights reserved. Proprietary & confide
 - [What is 16× screening output worth to your agency?](https://medrank-ai.deed.page/#roi): ROI calculator What is 16× screening output worth to your agency?
 - [Flat subscription. No commission.](https://medrank-ai.deed.page/#pricing): Pricing — locked Flat subscription.
 - [Healthcare-first. Self-hosted. Adaptive.](https://medrank-ai.deed.page/#compare): Why MedRank Healthcare-first.
+- [Practical healthcare hiring playbooks.](https://medrank-ai.deed.page/#guides): Guides Practical healthcare hiring playbooks.
 - [Questions, answered.](https://medrank-ai.deed.page/#faq): 
 - [Your next shortlist is one conversation away.](https://medrank-ai.deed.page/#demo): Ready to see your Top 10?
 
 ## FAQ
 - Q: What is MedRank AI?
-  A: MedRank AI is a healthcare hiring OS: it sources or imports CVs, parses them into structured candidate records, scores ATS fit, runs a voice-only adaptive AI interview that builds a structured profile, ranks the Top 10 by Final = 0.4 × ATS + 0.6 × Voice , and adds an optional CRM, client portal and candidate portal — all running on your own server.
+  A: MedRank AI is a healthcare hiring OS: it sources or imports CVs, parses them into structured candidate records, scores ATS fit, runs a voice-only adaptive AI interview that builds a structured profile, ranks the Top 10 by Final = 0.4 × ATS + 0.6 × Voice, and adds an optional CRM, client portal and candidate portal — all running on your own server.
 - Q: How does the voice-only AI interview work?
   A: Candidates get a signed link and a voice-only conversation. The AI interviewer greets them, asks four core questions (background & expertise, clinical evidence, compliance & CPD, aspirations & availability) and adapts with up to two follow-up or cross-questions per core — max 10 turns. It acknowledges each answer naturally, transcribes spoken answers with local Whisper/faster-whisper, an OpenAI-compatible STT endpoint or browser speech fallback, scores every answer and builds a profile. There is no typed answer path.
 - Q: Who owns MedRank AI, and is copying it allowed?
-  A: MedRank AI is proprietary software and the intellectual property of its owner — all rights reserved. Copying, reselling, reverse-engineering, redistributing or building a competing or derivative product without written permission is prohibited. Each deployment is bound to a hardware-fingerprint anti-clone licence (ML-DSA-signed when available, Ed25519/AES-256 fallback), and builds, models, data and public assets carry a Glimmer watermark (canary GLIM-52-6656-2026). Licensing enquiries: rudradevthacker@gmail.com . See IP & ownership .
+  A: MedRank AI is proprietary software and the intellectual property of its owner — all rights reserved. Copying, reselling, reverse-engineering, redistributing or building a competing or derivative product without written permission is prohibited. Each deployment is bound to a hardware-fingerprint anti-clone licence (ML-DSA-signed when available, Ed25519/AES-256 fallback), and builds, models, data and public assets carry a Glimmer watermark (canary GLIM-52-6656-2026). Licensing enquiries: rudradevthacker@gmail.com. See IP & ownership.
 - Q: Do we need an external LLM or GPU?
   A: No. MedRank resolves the AI adaptively: an OpenAI-compatible endpoint, Anthropic or Ollama when configured — otherwise a built-in deterministic interviewer, scorer and profile extractor. The voice-only interview, follow-ups, scoring and profile all work with zero external AI dependencies.
 - Q: Where is candidate data stored, and is it used to train AI?
@@ -59,7 +66,7 @@ Copyright: © 2026–2027 MedRank AI. All rights reserved. Proprietary & confide
 - Q: How is the score calculated?
   A: Final = 0.4 × ATS + 0.6 × Voice. ATS scores role, registration, UK experience, salary band and location. Voice uses a transparent rubric: relevance & depth 40, specificity & evidence (named tools, frameworks, numbers, situation-action-result) 30, communication & clarity 20, availability & motivation 10. Every answer shows a score and signal; the voice profile lists named evidence and any gaps.
 - Q: What does it cost, and is there a commission?
-  A: 1-month pilot £3,999 all-in for 20 candidates. Starter £1,999/mo, Growth £3,999/mo all-in, Enterprise from £7,999/mo (annual). Onboarding £6,999 is waived for the first 10 agencies or annual prepay. There is no placement commission, no success fee and no per-interview fee . AI voice overage is £25 per completed screen, or Unlimited add-on +£1,499/mo.
+  A: 1-month pilot £3,999 all-in for 20 candidates. Starter £1,999/mo, Growth £3,999/mo all-in, Enterprise from £7,999/mo (annual). Onboarding £6,999 is waived for the first 10 agencies or annual prepay. There is no placement commission, no success fee and no per-interview fee. AI voice overage is £25 per completed screen, or Unlimited add-on +£1,499/mo.
 - Q: How fast can we go live?
   A: Deployment is designed for 3–5 days with a standard runbook and onboarding checklist. You provide a server/VPS or on-prem machine with Python 3.12 and your client record mapping; we deploy, configure, import sample data and smoke-test with you.
 - Q: Does it support UAE / Saudi Arabia?
