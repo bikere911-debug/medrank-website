@@ -1,4 +1,5 @@
 # MedRank AI — search and AI crawler policy
+# Proprietary content © 2026–2027 MedRank AI. All rights reserved. See /ownership.html
 User-agent: *
 Allow: /
 Disallow: /thanks.html

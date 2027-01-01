@@ -1,0 +1,37 @@
+MEDRANK AI — PROPRIETARY SOFTWARE LICENCE
+Copyright © 2026–2027 MedRank AI. All rights reserved.
+
+This software, including its source code, object code, user interfaces,
+workflows, prompt libraries, scoring rubrics, profile-extraction logic,
+documentation, media, architecture, database schemas, APIs, designs and related
+materials (the "Product"), is proprietary and confidential information owned by
+MedRank AI ("Owner"). The Product is licensed, not sold.
+
+No licence or other right is granted except by a separate written agreement
+signed by the Owner. Without the Owner's prior written permission, you must not:
+1. copy, reproduce, mirror, publish, distribute, sublicense, sell, lease, rent or
+   otherwise make the Product available to any third party;
+2. modify, translate, adapt, merge, create derivative works from, decompile,
+   disassemble or reverse engineer the Product (except to the extent mandatory
+   law expressly permits);
+3. remove, alter or obscure any copyright, trademark, ownership, licence,
+   anti-clone or watermark notice;
+4. use the Product to build a competing product, or to train, benchmark or
+   improve another AI system;
+5. use the Product except under a valid, paid subscription, pilot or licence
+   agreement with the Owner.
+
+Each authorised deployment is bound to a hardware fingerprint and an
+ML-DSA-signed anti-clone licence (or the documented Ed25519/AES-256 fallback).
+Builds, models, data, transcripts and public materials carry the Glimmer
+watermark canary GLIM-52-6656-2026. Unauthorised copying, cloning or bypassing
+these controls is a breach of this licence and may violate copyright, database,
+trade-secret and computer-misuse laws.
+
+Third-party components (if any) remain under their own licences; this licence
+does not override them. This document is a proprietary notice and licence, not
+legal advice.
+
+Owner: MedRank AI
+Licensing & permissions: rudradevthacker@gmail.com
+Full IP notice: https://medrank-ai.deed.page/ownership.html

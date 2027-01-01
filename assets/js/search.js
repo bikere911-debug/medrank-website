@@ -26,7 +26,7 @@
 
   var SYN_GROUPS = [
     ["pricing", "price", "cost", "fee", "fees", "plan", "plans", "pilot", "subscription", "commission", "budget", "quote", "monthly", "yearly", "billing", "payment", "charge"],
-    ["voice", "interview", "interviews", "speak", "spoken", "speech", "microphone", "audio", "listen", "recording", "transcript", "begun", "adaptive", "followup", "follow", "crossquestion", "question", "questions"],
+    ["voice", "interview", "interviews", "speak", "spoken", "speech", "microphone", "audio", "listen", "recording", "transcript", "adaptive", "followup", "follow", "crossquestion", "question", "questions"],
     ["gulf", "uae", "dubai", "saudi", "ksa", "arabic", "rtl", "dha", "doh", "mohap", "scfhs", "qchp", "nhra", "dataflow", "emiratisation", "nitaqat", "bayt", "expat", "residency", "visa"],
     ["security", "pqc", "quantum", "encryption", "mlkem", "mldsa", "dilithium", "kyber", "anticlone", "clone", "watermark", "glimmer", "selfhosted", "onprem", "hacking", "licence", "license", "fingerprint"],
     ["roi", "savings", "saving", "calculator", "return", "math", "492k", "16x", "throughput", "multiplier", "payback"],
@@ -279,8 +279,8 @@
 
   function safeHref(url) {
     var u = String(url || "");
-    if (/^#[A-Za-z0-9_-]+$/.test(u) || u === "privacy.html" || u === "privacy.html#privacy") return u;
-    if (/^privacy\.html(#[A-Za-z0-9_-]+)?$/.test(u)) return u;
+    if (/^#[A-Za-z0-9_-]+$/.test(u)) return u;
+    if (/^(privacy|ownership)\.html(#[A-Za-z0-9_-]+)?$/.test(u)) return u;
     return "#top";
   }
 

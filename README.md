@@ -8,7 +8,8 @@ Static marketing site for **MedRank AI** — the self-hosted healthcare hiring O
 - Deploy to any static host (GitHub Pages, Cloudflare Pages, Netlify).
 - Local preview: `python -m http.server 8080`
 - **Grounded AI search (`#ask`):** `assets/js/search.js` + auto-generated `assets/js/search-index.js` / `assets/data/search-index.json` answer questions from this site's content and link to the right section; shareable via `?q=`. Optional external endpoint via `aiSearchEndpoint` in `assets/js/config.js`.
-- **AI/search SEO files:** `llms.txt`, `llms-full.txt`, `robots.txt` (AI crawlers allowed), `sitemap.xml`, JSON-LD schema in `index.html` / `privacy.html`, and the IndexNow key file. These are regenerated from the HTML by the internal `website_ops/auto_seo.py` on every deploy.
+- **AI/search SEO files:** `llms.txt`, `llms-full.txt`, `robots.txt` (AI crawlers allowed), `sitemap.xml`, JSON-LD schema in `index.html` / `privacy.html` / `ownership.html`, and the IndexNow key file. These are regenerated from the HTML by the internal `website_ops/auto_seo.py` on every deploy.
+- **Intellectual property:** `ownership.html` (IP & ownership notice), `LICENSE.txt` (proprietary licence), copyright metadata/footer notices, JSON-LD `license`/`copyrightNotice`, and Glimmer watermark canary `GLIM-52-6656-2026`. © 2026–2027 MedRank AI. All rights reserved. No copying, resale, reverse engineering or competing use without written permission.
 
 ## Editing
 - **Links & contact:** edit `assets/js/config.js` (email, Cal.com/Tally URL, optional form POST endpoint).
