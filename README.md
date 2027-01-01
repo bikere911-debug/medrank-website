@@ -1,5 +1,7 @@
 ﻿# MedRank AI — Marketing Website
 
+**Live:** https://medrank-ai.deed.page/ (GitHub Pages backup: https://bikere911-debug.github.io/medrank-website/)
+
 Static marketing site for **MedRank AI** — the self-hosted healthcare hiring OS: sourcing, adaptive CV parsing, ATS scoring, a voice-only adaptive AI interview (English + Arabic/RTL), structured voice profiles, Gulf licensing/DataFlow/localisation fields, CRM, client portal and candidate portal — with post-quantum-ready security (ML-KEM/ML-DSA hybrid or Ed25519/AES fallback), hardware anti-clone licensing and Glimmer watermarking.
 
 - Pure HTML/CSS/JS — no build step, no external fonts, no trackers.
