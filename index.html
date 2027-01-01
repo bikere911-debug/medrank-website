@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MedRank AI — 1,000 CVs → Top 10, ranked by AI · Voice-only adaptive interviews</title>
+<meta name="description" content="MedRank AI is the healthcare hiring OS: sourcing, adaptive CV parsing, ATS scoring, a voice-only adaptive AI interview that builds a structured candidate profile, CRM, client and candidate portals — self-hosted on your own servers. £3,999/mo all-in. No placement commission, no per-interview fees.">
+<meta name="keywords" content="healthcare recruitment software, AI ATS healthcare, voice-only AI interview, nursing recruitment AI, NMC GMC HCPC screening, healthcare recruitment CRM, self-hosted AI hiring, Begun-style AI interview, MedRank AI">
+<link rel="canonical" href="https://bikere911-debug.github.io/medrank-website/">
+<meta name="theme-color" content="#04060f">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="apple-touch-icon" href="assets/img/og-image.jpg">
+<link rel="manifest" href="site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MedRank AI">
+<meta property="og:title" content="MedRank AI — 1,000 CVs → Top 10, ranked by AI">
+<meta property="og:description" content="Voice-only adaptive AI interview (Begun-style profile building) + ATS + CRM + client & candidate portals. Self-hosted healthcare hiring OS. £3,999/mo all-in, no placement commission.">
+<meta property="og:url" content="https://bikere911-debug.github.io/medrank-website/">
+<meta property="og:image" content="https://bikere911-debug.github.io/medrank-website/assets/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MedRank AI — 1,000 CVs → Top 10, ranked by AI">
+<meta name="twitter:description" content="Voice-only adaptive AI interview + ATS + CRM + portals. Self-hosted on your servers. £3,999/mo all-in, no placement commission.">
+<meta name="twitter:image" content="https://bikere911-debug.github.io/medrank-website/assets/img/og-image.jpg">
+<script src="assets/js/flag.js"></script>
+<link rel="stylesheet" href="assets/css/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "MedRank AI",
+      "url": "https://bikere911-debug.github.io/medrank-website/",
+      "logo": "https://bikere911-debug.github.io/medrank-website/assets/img/logo.svg",
+      "description": "Healthcare-first AI hiring OS: sourcing, ATS, voice-only adaptive AI interviews, CRM and portals — self-hosted.",
+      "email": "demo@medrank.ai"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "MedRank AI",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Self-hosted (Linux, macOS, Windows) — Python",
+      "description": "Healthcare recruitment OS with ATS scoring, voice-only adaptive AI interviews and structured voice profiles, optional CRM, client portal and candidate portal.",
+      "offers": [
+        {"@type": "Offer", "name": "1-month pilot", "price": "3999", "priceCurrency": "GBP", "description": "All-in pilot, 20 candidates, no placement commission."},
+        {"@type": "Offer", "name": "Starter", "price": "1999", "priceCurrency": "GBP", "description": "Monthly plan: 5 seats, 300 CVs parsed/mo, 50 AI voice screens/mo, ATS + CRM."},
+        {"@type": "Offer", "name": "Growth", "price": "3999", "priceCurrency": "GBP", "description": "All-in monthly plan: 15 seats, 1,000 CVs parsed/mo, 200 AI voice screens/mo, ATS + voice interview + CRM + portals."},
+        {"@type": "Offer", "name": "Enterprise", "price": "7999", "priceCurrency": "GBP", "description": "From £7,999/mo annual: SSO, SLA, audit pack, unlimited fair-use voice, on-prem support."}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "How does the voice-only AI interview work?", "acceptedAnswer": {"@type": "Answer", "text": "Candidates speak their answers — there is no typed answer box. The AI interviewer greets the candidate, asks four core questions and adapts with up to two follow-up or cross-questions per core (max 10 turns), then transcribes the conversation, scores every answer and builds a structured voice profile. A human recruiter reviews before any decision."}},
+        {"@type": "Question", "name": "Do we need an external LLM or GPU?", "acceptedAnswer": {"@type": "Answer", "text": "No. MedRank resolves adaptively: any OpenAI-compatible endpoint, Anthropic or Ollama when configured, otherwise a built-in deterministic interviewer, scorer and profile extractor. Speech-to-text can be local Whisper/faster-whisper, an OpenAI-compatible endpoint, or browser speech recognition as a voice-only fallback."}},
+        {"@type": "Question", "name": "Where does candidate data live?", "acceptedAnswer": {"@type": "Answer", "text": "On your own server. Candidate links are HMAC-signed, answers are recorded and transcribed only for the application, never used to train AI models, and a human recruiter reviews the transcript before decisions."}},
+        {"@type": "Question", "name": "What does MedRank cost?", "acceptedAnswer": {"@type": "Answer", "text": "1-month pilot £3,999 all-in for 20 candidates. Starter £1,999/mo, Growth £3,999/mo all-in, Enterprise from £7,999/mo (annual). Onboarding £6,999 is waived for the first 10 agencies or annual prepay. No placement commission, no success fees, no per-interview fees. AI voice overage is £25 per completed screen, or Unlimited add-on +£1,499/mo."}}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="top">
+  <div class="container nav-inner">
+    <a class="brand" href="#top" aria-label="MedRank AI home">
+      <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 19V11M9.5 19V5M15 19v-7M20.5 19V8"/></svg></span>
+      <span>MedRank <span style="color:#818cf8">AI</span><small>Talent Intelligence</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#why">Why MedRank</a>
+      <a href="#voice">Voice interview</a>
+      <a href="#how">How it works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-ghost btn-sm" href="#film">Watch film</a>
+      <button class="btn btn-primary btn-sm" type="button" data-open-demo>Book a demo →</button>
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile">
+    <a href="#why">Why MedRank</a>
+    <a href="#voice">Voice interview</a>
+    <a href="#film">Film</a>
+    <a href="#how">How it works</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#faq">FAQ</a>
+    <button class="btn btn-primary" type="button" data-open-demo>Book a 20-min demo →</button>
+  </nav>
+</header>
+
+<main id="main">
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow reveal">Healthcare hiring OS · Self-hosted</span>
+      <h1 class="reveal d1">1,000 CVs → Top 10,<br><span class="line grad-text">ranked by AI.</span></h1>
+      <p class="lead reveal d2">Source, parse, ATS-score and <b style="color:#f1f4ff">voice-screen</b> every healthcare applicant — then hand your team a ranked shortlist on your own servers. Healthcare-native, explainable, and priced to win.</p>
+
+      <div class="voice-wedge reveal d2">
+        <span class="mic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0"/><path d="M12 19v3"/></svg></span>
+        <div>
+          <strong>Talk once. Get profiled. Get ranked.</strong>
+          <p>A <b style="color:#dbe2f5">voice-only adaptive AI interview</b> — the AI listens, asks natural follow-up questions on what the clinician actually says, and builds a structured profile + per-answer score. No typed answers. No trick questions.</p>
+        </div>
+      </div>
+
+      <div class="hero-cta reveal d3">
+        <button class="btn btn-primary btn-lg" type="button" data-open-demo>Book a 20-min demo →</button>
+        <button class="btn btn-ghost btn-lg" type="button" data-open-film>▶ Watch the 5:11 film</button>
+        <a class="link" href="#roi">Run your ROI numbers</a>
+      </div>
+
+      <div class="chips hero-chips reveal d4">
+        <span class="chip teal"><span class="dot"></span>Self-hosted · your data</span>
+        <span class="chip">Voice-only adaptive interview</span>
+        <span class="chip">Any model — or none</span>
+        <span class="chip">No placement commission</span>
+        <span class="chip">No per-interview fees</span>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal d2">
+      <div class="browser-frame">
+        <div class="browser-bar" aria-hidden="true">
+          <i></i><i></i><i></i>
+          <span class="browser-url">medrank.ai · recruiter dashboard · ranked shortlist</span>
+        </div>
+        <div class="hero-media">
+          <img src="assets/img/shots/dashboard.jpg" alt="MedRank AI recruiter dashboard showing ranked healthcare candidates, ATS, Voice and Final scores" width="1600" height="1000" fetchpriority="high">
+          <div class="shade"></div>
+          <button class="play-btn" type="button" data-open-film aria-label="Play the MedRank AI film">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+          </button>
+          <div class="hero-media-caption">
+            <b>1,000 CVs → Top 10</b>
+            <span>Final = 0.4 × ATS + 0.6 × Voice</span>
+          </div>
+        </div>
+      </div>
+      <div class="float-card f1" aria-hidden="true">
+        <div class="l">Voice-only interview</div>
+        <div class="v">92 <span style="font-size:12px;color:#8b93b3;font-weight:600">/ 100</span></div>
+        <div class="s">Adaptive · structured profile</div>
+      </div>
+      <div class="float-card f2" aria-hidden="true">
+        <div class="l">Profile captured</div>
+        <div class="s" style="margin-top:2px;color:#c7d2fe">NMC · 5 yrs · cardiology ward</div>
+        <div class="tiny-bars"><i style="height:8px"></i><i style="height:14px"></i><i style="height:11px"></i><i style="height:19px"></i><i style="height:16px"></i></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= STATS / WHY ================= -->
+<section class="stats-strip" id="why" aria-label="MedRank proof points">
+  <div class="container stats-grid">
+    <div class="stat reveal"><div class="v grad-text" data-count="16" data-suffix="×">16×</div><div class="l">Screening output</div><div class="s">1 recruiter-day per role → 30 minutes</div></div>
+    <div class="stat reveal d1"><div class="v grad-text">£492k</div><div class="l">Saved per year at 16×</div><div class="s">£41,001/mo vs 16 recruiters · assumptions below</div></div>
+    <div class="stat reveal d2"><div class="v grad-text">1,000→10</div><div class="l">Funnel, ranked by AI</div><div class="s">1,000 CVs → 100 ATS → 30 voice → 10 to call</div></div>
+    <div class="stat reveal d3"><div class="v grad-text">£3,999<span style="font-size:14px;color:#8b93b3;font-weight:600">/mo</span></div><div class="l">All-in · no commission</div><div class="s">No success fees · no per-interview fees</div></div>
+  </div>
+</section>
+
+<!-- ================= VOICE INTERVIEW ================= -->
+<section class="section" id="voice">
+  <div class="container">
+    <div class="voice-grid">
+      <div>
+        <span class="eyebrow reveal">Voice-only AI interview · Begun-style profile agent</span>
+        <h2 class="reveal d1" style="margin-top:12px">A real conversation,<br><span class="grad-text">not a form.</span></h2>
+        <p class="lead reveal d2" style="margin-top:16px">Static question banks can't hear what a clinician actually knows. MedRank runs a <b style="color:#f1f4ff">voice-only, adaptive interview</b>: it greets the candidate, acknowledges each answer and asks tailored follow-up questions — then turns the conversation into a structured profile and a transparent score.</p>
+
+        <div class="voice-points">
+          <div class="vpoint reveal"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v18M5 8l7-5 7 5M5 16l7 5 7-5"/></svg></span><div><b>4 core questions + up to 2 deep probes each</b><span>Background & expertise · clinical evidence · compliance & CPD · aspirations & availability. Max 10 turns, driven by what the candidate says.</span></div></div>
+          <div class="vpoint reveal d1"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0"/><path d="M12 19v3"/></svg></span><div><b>Voice only — nothing to type</b><span>Microphone recording → local Whisper / faster-whisper or an OpenAI-compatible STT endpoint → browser speech fallback. Typed answers are rejected by the API.</span></div></div>
+          <div class="vpoint reveal d2"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19V5M4 19h16M8 15l3-4 3 3 5-7"/></svg></span><div><b>Specificity beats polish</b><span>Probes push for real examples, named tools, regulatory frameworks, outcomes and availability — and score specificity (30 pts) alongside depth, communication and motivation.</span></div></div>
+          <div class="vpoint reveal d3"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3l8 4v6c0 5-3.5 7.5-8 8-4.5-.5-8-3-8-8V7l8-4z"/><path d="M9 12l2 2 4-4"/></svg></span><div><b>Transcript + voice profile + human review</b><span>Every answer is scored; the profile captures registration, years, specialties, evidence, tools, compliance, availability and gaps. A recruiter reviews before any decision — never used to train AI models.</span></div></div>
+        </div>
+
+        <div class="voice-clips">
+          <button class="media-card reveal d1" type="button" data-open-video="assets/video/voice-dashboard.mp4" data-title="Recruiter dashboard — voice-only AI screen" data-poster="assets/img/shots/voice-dashboard.jpg" aria-label="Play dashboard voice interview clip">
+            <img src="assets/img/shots/voice-dashboard.jpg" alt="Recruiter dashboard voice-only AI screen with natural conversation and follow-up questions" width="640" height="360" loading="lazy">
+            <span class="m-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+            <span class="media-meta"><b>Dashboard · voice screen</b><span>58s</span></span>
+          </button>
+          <button class="media-card reveal d2" type="button" data-open-video="assets/video/voice-candidate.mp4" data-title="Candidate portal — signed voice-only interview" data-poster="assets/img/shots/candidate-voice.jpg" aria-label="Play candidate portal voice interview clip">
+            <img src="assets/img/shots/candidate-voice.jpg" alt="Candidate voice portal showing AI interviewer chat thread, microphone recording and read-only transcript" width="640" height="360" loading="lazy">
+            <span class="m-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+            <span class="media-meta"><b>Candidate portal · voice-only</b><span>54s</span></span>
+          </button>
+        </div>
+      </div>
+
+      <!-- animated conversation mock -->
+      <aside class="voice-demo card reveal d1" aria-label="Example voice-only AI interview conversation">
+        <div class="chat-head">
+          <span class="who"><span class="av">AI</span><span>MedRank AI Interviewer <span style="color:var(--dim);font-weight:600">· Amira K.</span></span></span>
+          <span class="status"><span class="dot"></span>Voice-only</span>
+        </div>
+        <div class="chat" id="voiceChat">
+          <div class="msg ai"><span class="mav">AI</span><div class="mb"><span class="mack">Hi Amira, I'm MedRank's AI interviewer. Thanks for making the time — let's have a real chat about your nursing experience.</span><span style="display:block">Tell me about your nursing background — your current role, how many years you've been registered, and which clinical settings you've worked in.</span></div></div>
+          <div class="msg me"><span class="mav">You</span><div class="mb">I'm an NMC registered nurse with five years on a busy cardiology ward and a medical assessment unit.</div></div>
+          <div class="msg ai"><span class="mav">AI</span><div class="mb"><span class="mack">Thanks — that's helpful.</span><span style="display:block">Tell me about a time you handled a deteriorating patient. What did you notice, what did you do, and what was the outcome?</span></div></div>
+          <div class="msg me"><span class="mav">You</span><div class="mb">I assessed the patient and escalated to the doctor.</div></div>
+          <div class="msg ai"><span class="mav">AI</span><div class="mb"><span class="mfu">AI follow-up · outcome</span><span class="mack" style="margin-top:4px">Thanks — I'd like to dig a little deeper there.</span><span style="display:block">What was the outcome for the patient, and how did you document it afterwards?</span></div></div>
+          <div class="msg me"><span class="mav">You</span><div class="mb">The patient stabilised within 10 minutes; I documented the event and handed over using SBARR.</div></div>
+        </div>
+        <div class="rec-bar" aria-hidden="true">
+          <span class="pulse"></span>
+          <span class="wave"><i></i><i></i><i></i><i></i><i></i></span>
+          <span>Listening to spoken answer… browser speech or local Whisper</span>
+        </div>
+        <div class="profile-strip">
+          <div class="row"><b>Profile built from the conversation</b><span>structured · not a black box</span></div>
+          <div class="pchips">
+            <span class="pchip">NMC registered</span>
+            <span class="pchip">5 years experience</span>
+            <span class="pchip">Cardiology ward</span>
+            <span class="pchip">NEWS / SBARR</span>
+            <span class="pchip">Escalation</span>
+            <span class="pchip">Revalidation + CPD</span>
+            <span class="pchip">4 weeks' notice</span>
+          </div>
+          <div class="score-row">
+            <div class="score-tile"><p>Voice</p><b>92</b></div>
+            <div class="score-tile"><p>ATS</p><b>100</b></div>
+            <div class="score-tile fin"><p>Final</p><b>95.2</b></div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FILM ================= -->
+<section class="section tight" id="film">
+  <div class="container">
+    <div class="film-wrap">
+      <button class="film-frame reveal" type="button" data-open-film aria-label="Play the MedRank AI film (5 minutes 11 seconds)">
+        <img src="assets/img/poster.jpg" alt="MedRank AI film poster — 1,000 CVs to Top 10, ranked by AI" width="1280" height="720" loading="lazy">
+        <span class="film-badge">Product film · 2026</span>
+        <span class="play-btn" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+        <span class="film-meta">5:11 · Real product recordings</span>
+      </button>
+      <div class="reveal d1">
+        <span class="eyebrow">Watch the 5-minute film</span>
+        <h2 style="margin-top:12px;font-size:clamp(28px,3.4vw,40px)">See the whole stack,<br><span class="grad-text">start to shortlist.</span></h2>
+        <p class="lead" style="margin-top:14px;font-size:14.5px">From 1,000 CVs to a ranked Top 10, with real screen recordings of the recruiter dashboard, the voice-only AI interview, client CRM, candidate portal and client portal.</p>
+        <div class="chapter-list" aria-label="Film chapters">
+          <button class="chapter" type="button" data-open-film data-time="0"><span>01 · Hook — 1,000 CVs → Top 10</span><time>0:00</time></button>
+          <button class="chapter" type="button" data-open-film data-time="27"><span>02 · The math — 16× / £492k</span><time>0:27</time></button>
+          <button class="chapter" type="button" data-open-film data-time="89"><span>03 · Two transparent scores</span><time>1:29</time></button>
+          <button class="chapter" type="button" data-open-film data-time="145"><span>04 · Voice-only adaptive interview</span><time>2:25</time></button>
+          <button class="chapter" type="button" data-open-film data-time="217"><span>05 · Candidate voice portal</span><time>3:37</time></button>
+          <button class="chapter" type="button" data-open-film data-time="295"><span>06 · Pilot offer & CTA</span><time>4:55</time></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= HOW IT WORKS ================= -->
+<section class="section" id="how">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow">How it works</span>
+      <h2>Source → screen → <span class="grad-text">rank &amp; act.</span></h2>
+      <p class="lead" style="text-align:center">One workflow instead of a stitched stack — everything runs on your server with adaptive AI that works with any model endpoint or none at all.</p>
+    </div>
+    <div class="steps">
+      <article class="step reveal"><span class="num">1</span><h3>Source</h3><p>Pull applicants from Indeed, Reed, NHS Jobs and specialist health boards — or import your own CVs.</p><span class="tagline">Indeed · Reed · NHS Jobs</span></article>
+      <article class="step reveal d1"><span class="num">2</span><h3>Parse</h3><p>Adaptive parser turns every CV into structured data: role, registration, UK experience, salary, location.</p><span class="tagline">100% structured</span></article>
+      <article class="step reveal d2"><span class="num">3</span><h3>ATS score</h3><p>Healthcare-native ATS filter scores role, NMC/GMC/HCPC, UK experience, salary band and location.</p><span class="tagline">0–100 · explainable</span></article>
+      <article class="step reveal d3"><span class="num">4</span><h3>Voice screen</h3><p>A voice-only adaptive AI interview listens, follows up, builds a structured profile and scores every answer.</p><span class="tagline">No typed answers</span></article>
+      <article class="step reveal d4"><span class="num">5</span><h3>Rank &amp; act</h3><p>Final = 0.4 × ATS + 0.6 × Voice. Work the ranked Top 10 in the dashboard, CRM, client portal and candidate portal.</p><span class="tagline">Shortlist at 85+</span></article>
+    </div>
+    <div class="steps-shot reveal d2">
+      <img src="assets/img/shots/voice-dashboard.jpg" alt="MedRank AI recruiter dashboard: ranked candidates and the voice-only adaptive AI screen with chat bubbles, transcript, per-answer scores and candidate voice profile" width="1600" height="1000" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- ================= FEATURES ================= -->
+<section class="section" id="features">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Built for healthcare recruitment</span>
+      <h2>One stack. <span class="grad-text">Every stage.</span></h2>
+      <p class="lead">Sourcing, parsing, ATS, voice-only AI interviews, CRM, client portal and candidate portal — self-hosted, explainable and healthcare-native.</p>
+    </div>
+    <div class="features">
+      <article class="feature reveal"><span class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg></span><h3>Recruiter dashboard</h3><p>KPIs, search, filters, sort, Kanban, candidate modal with ATS / Voice / Final breakdown, Send-to-Client, activity ledger and CSV export.</p></article>
+      <article class="feature reveal d1"><span class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0"/><path d="M12 19v3"/></svg></span><h3>Voice-only AI interview</h3><p>4 core questions + adaptive follow-ups, natural acknowledgement, browser or local STT, transcript + structured profile. No typed answers.</p></article>
+      <article class="feature reveal d2"><span class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19V5M4 19h16M8 15l3-4 3 3 5-7"/></svg></span><h3>Explainable ranking</h3><p>Final = 0.4 × ATS + 0.6 × Voice. Every point is visible — per-answer voice scores, matched signals and profile evidence.</p></article>
+      <article class="feature reveal d3"><span class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><h3>CRM + PSL</h3><p>Client cards with open roles, preferred supplier lists, placements, revenue and each client's Top 3 candidates.</p></article>
+      <article class="feature reveal"><span class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 4v6c0 5-3.5 7.5-8 8-4.5-.5-8-3-8-8V7l8-4z"/></svg></span><h3>Client portal</h3><p>Dedicated own-data-only portal for clients: their roles, placements and shortlisted candidates — never another client's data.</p></article>
+      <article class="feature reveal d1"><span class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span><h3>Secure by design</h3><p>Role-based login (admin / recruiter / client), HMAC-signed candidate links, masked secrets, AES-256, PQC keys and watermark checks.</p></article>
+      <article class="feature reveal d2"><span class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/><circle cx="12" cy="12" r="3"/></svg></span><h3>Adaptive AI — no lock-in</h3><p>Auto-detects an OpenAI-compatible endpoint, Anthropic or Ollama — or runs the built-in deterministic fallback. Zero external AI required.</p></article>
+      <article class="feature reveal d3"><span class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M4 9h16M9 20V9"/></svg></span><h3>Candidate portal</h3><p>A signed, tamper-proof link to a voice-only conversation: no installation, no typing — just speak and get a fair, transparent screen.</p></article>
+    </div>
+
+    <div class="shots-grid">
+      <figure class="shot-frame reveal" style="margin:0">
+        <img src="assets/img/shots/candidate-result.jpg" alt="Candidate portal result screen: Voice, ATS and Final scores, per-question breakdown and voice profile built from spoken answers" width="1200" height="800" loading="lazy">
+        <figcaption class="cap"><b>Candidate portal · result</b><span>Voice / ATS / Final · profile summary</span></figcaption>
+      </figure>
+      <figure class="shot-frame reveal d1" style="margin:0">
+        <img src="assets/img/shots/crm.jpg" alt="MedRank AI client CRM with preferred supplier lists, open jobs, placements and top candidates" width="900" height="700" loading="lazy">
+        <figcaption class="cap"><b>CRM + PSL</b><span>Clients, roles, placements</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ROI CALCULATOR ================= -->
+<section class="section" id="roi">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">ROI calculator</span>
+      <h2>What is 16× screening output <span class="grad-text">worth to your agency?</span></h2>
+      <p class="lead">Plug in your recruiter cost and screening time. The math uses the MedRank workflow: one role = 1,000 applications → a ranked Top 10 in 30 minutes.</p>
+    </div>
+    <div class="roi-grid">
+      <section class="roi-card card reveal">
+        <span class="tag">Your numbers</span>
+        <h3>Inputs</h3>
+        <p class="hint">Defaults match our published assumptions — edit to match your agency.</p>
+        <div class="roi-form">
+          <div class="field"><label for="recruiters">Recruiters on screening</label><input id="recruiters" type="number" min="1" max="200" step="1" value="16"></div>
+          <div class="field"><label for="cost">Loaded cost / recruiter / month (£)</label><input id="cost" type="number" min="500" max="20000" step="100" value="3000"></div>
+          <div class="field"><label for="manualH">Manual screening per role (hours)</label><input id="manualH" type="number" min="0.5" max="80" step="0.5" value="8"></div>
+          <div class="field"><label for="aiM">With MedRank per role (minutes)</label><input id="aiM" type="number" min="5" max="240" step="5" value="30"></div>
+          <div class="field"><label for="price">MedRank Growth plan / month (£)</label><input id="price" type="number" min="0" max="20000" step="100" value="3999"></div>
+          <div class="field"><label for="days">Working days / month</label><input id="days" type="number" min="15" max="26" step="1" value="21"></div>
+        </div>
+        <div style="margin-top:16px;display:flex;flex-wrap:wrap;gap:10px">
+          <button class="btn btn-primary btn-sm" type="button" data-open-demo>Book a 20-min demo →</button>
+          <a class="btn btn-ghost btn-sm" href="#pricing">See pricing</a>
+        </div>
+      </section>
+      <section class="roi-card card reveal d1">
+        <span class="tag">The math</span>
+        <h3>Your result</h3>
+        <p class="hint">Every number recomputes live.</p>
+        <div class="kpis">
+          <div class="kpi good"><p class="l">Throughput multiplier</p><p class="v" id="kMult">16×</p><p class="s" id="kMultSub">1 recruiter does the work of 16</p></div>
+          <div class="kpi good"><p class="l">Annual saving</p><p class="v" id="kYear">£492,012</p><p class="s" id="kMonth">£41,001 / month</p></div>
+          <div class="kpi"><p class="l">Cost per screened role</p><p class="v" id="kRole">£142.86 → £20.83</p><p class="s">manual → with MedRank</p></div>
+          <div class="kpi"><p class="l">Software ROI</p><p class="v" id="kRoi">11.3×</p><p class="s">recruiter cost avoided vs £3,999/mo</p></div>
+        </div>
+        <div class="roi-bar"><i id="barSave" style="width:0%"></i></div>
+        <p class="xs mut" id="barNote">Share of your current screening payroll saved</p>
+        <div class="kpis" style="margin-top:12px">
+          <div class="kpi"><p class="l">Conservative end-to-end</p><p class="v" id="k8">—</p><p class="s">1 recruiter does the work of 8</p></div>
+          <div class="kpi"><p class="l">Very conservative</p><p class="v" id="k5">—</p><p class="s">1 recruiter does the work of 5</p></div>
+        </div>
+      </section>
+    </div>
+    <p class="disclaimer"><b>Assumptions:</b> 8-hour day · working days/month as selected · loaded recruiter cost as entered (default £3,000/mo ≈ £36k/yr) · output measured on the screening step (1,000 CVs → Top 10) · 16× assumes a full manual day vs 30 minutes with MedRank; conservative 5–8× allows for interviews, onboarding and client work. Illustrative, not a guarantee. MedRank AI · 1-month pilot · 20 candidates · £3,999 all-in · no placement commission · no per-interview fees.</p>
+  </div>
+</section>
+
+<!-- ================= PRICING ================= -->
+<section class="section" id="pricing">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow">Pricing — locked</span>
+      <h2>Flat subscription. <span class="grad-text">No commission.</span></h2>
+      <p class="lead" style="text-align:center">No placement commission, no success fees, no per-interview fees. Start with a one-month pilot and see the ranked Top 10 for yourself.</p>
+    </div>
+
+    <div class="pilot-banner reveal">
+      <div class="pb-left">
+        <span class="pb-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/></svg></span>
+        <div><b>1-month pilot · 20 candidates · full workflow</b><span>Setup waived for first 10 agencies · feedback + reference · converts to Growth monthly</span></div>
+      </div>
+      <div class="pb-price"><b>£3,999</b><span> all-in · no commission</span></div>
+      <button class="btn btn-primary" type="button" data-open-demo>Start a pilot →</button>
+    </div>
+
+    <div class="pricing">
+      <article class="plan reveal">
+        <div class="pname">Starter</div>
+        <div class="pprice"><b>£1,999</b><span>/ month</span></div>
+        <p class="pdesc">For a small agency getting its first AI-ranked pipeline.</p>
+        <ul>
+          <li><b>5 seats</b></li>
+          <li>300 CVs parsed / month</li>
+          <li>50 AI voice screens / month</li>
+          <li>ATS + CRM</li>
+          <li>Self-hosted deployment</li>
+          <li>Adaptive AI or built-in fallback</li>
+        </ul>
+        <div class="pbtn"><button class="btn btn-ghost" type="button" data-open-demo data-plan="Starter">Talk to us →</button></div>
+      </article>
+
+      <article class="plan featured reveal d1">
+        <div class="pname">Growth</div>
+        <div class="pprice"><b>£3,999</b><span>/ month all-in</span></div>
+        <p class="pdesc">The full healthcare hiring OS for a growing recruitment team.</p>
+        <ul>
+          <li><b>15 seats</b></li>
+          <li>1,000 CVs parsed / month</li>
+          <li>200 AI voice screens / month</li>
+          <li>ATS + <b>voice-only adaptive AI interview</b> + profiles</li>
+          <li>CRM + client portal + candidate portal</li>
+          <li>Self-hosted · adaptive AI (any endpoint or none)</li>
+          <li>Explainable scores · human review</li>
+        </ul>
+        <div class="pbtn"><button class="btn btn-primary" type="button" data-open-demo data-plan="Growth">Book a demo →</button></div>
+      </article>
+
+      <article class="plan reveal d2">
+        <div class="pname">Enterprise</div>
+        <div class="pprice"><b>£7,999+</b><span>/ month · annual</span></div>
+        <p class="pdesc">For NHS trusts, hospital groups and care providers.</p>
+        <ul>
+          <li>SSO &amp; SLA</li>
+          <li>Audit / bias pack</li>
+          <li>Unlimited fair-use voice (up to 2,000/mo)</li>
+          <li>On-prem support &amp; tailored onboarding</li>
+          <li>Role isolation + data residency</li>
+          <li>Priority roadmap input</li>
+        </ul>
+        <div class="pbtn"><button class="btn btn-ghost" type="button" data-open-demo data-plan="Enterprise">Talk to sales →</button></div>
+      </article>
+    </div>
+    <div class="pricing-notes reveal">
+      <span><b style="color:#c7d2fe">Onboarding &amp; deployment:</b> £6,999 one-off — waived for the first 10 agencies or annual prepay · 50/50 milestones · 3–5 day go-live.</span>
+      <span><b style="color:#c7d2fe">AI voice:</b> £25 per completed screen over allowance, or Unlimited Voice add-on +£1,499/mo · same-candidate retries within a calendar month not double-counted.</span>
+      <span><b style="color:#c7d2fe">Terms:</b> annual = 10 months for 12 · no placement commission, no success fees, no per-interview fees.</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= COMPARE ================= -->
+<section class="section" id="compare">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Why MedRank</span>
+      <h2>Healthcare-first. <span class="grad-text">Self-hosted. Adaptive.</span></h2>
+      <p class="lead">Enterprise suites cost six figures and take months. Point tools cover one slice. Static question-bank interviews hear answers but don't dig deeper. MedRank folds the whole workflow into one stack at agency pricing.</p>
+    </div>
+    <div class="table-wrap reveal">
+      <table class="cmp">
+        <thead>
+          <tr><th scope="col">Capability</th><th scope="col" class="medrank">MedRank AI</th><th scope="col">Enterprise suites</th><th scope="col">Generic ATS</th><th scope="col">Static question-bank interviews</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Deployment &amp; data</th><td class="medrank">Self-hosted on your servers · live in days</td><td>Cloud, 3–6 month rollout</td><td>Cloud SaaS</td><td>Cloud with per-interview fees</td></tr>
+          <tr><th scope="row">Price</th><td class="medrank">From £3,999/mo all-in · pilot £3,999 / 20 candidates</td><td>Public list prices often $25k–$100k+/yr</td><td>Seat costs, AI add-ons extra</td><td>Per-interview / per-seat fees</td></tr>
+          <tr><th scope="row">Healthcare-native scoring</th><td class="medrank yes">NMC / GMC / HCPC · UK experience · salary band · NHS PSL</td><td>Generic, needs heavy config</td><td>Keyword matching</td><td>Generic rubric</td></tr>
+          <tr><th scope="row">Voice interview</th><td class="medrank"><span class="yes">Voice-only, adaptive follow-ups + structured profile</span></td><td>Static or optional add-on</td><td>Not included</td><td>Static question bank; no profile</td></tr>
+          <tr><th scope="row">Explainable score</th><td class="medrank yes">0.4 × ATS + 0.6 × Voice · per-answer breakdown + profile evidence</td><td>Often custom / opaque</td><td>Rules only</td><td>Scorecard, rarely itemised</td></tr>
+          <tr><th scope="row">No placement commission</th><td class="medrank yes">Flat subscription only · no success fees · no per-interview fees</td><td>Platform fee + implementation</td><td>Seat fees</td><td>Per-interview fees</td></tr>
+          <tr><th scope="row">AI requirement</th><td class="medrank yes">Any LLM/STT endpoint — or built-in fallback, no GPU required</td><td>Vendor cloud AI only</td><td>Limited or none</td><td>Vendor cloud AI only</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="disclaimer table-note">Third-party pricing ranges are public list-price indications gathered in 2026 for comparison; product names belong to their owners and MedRank is not affiliated with them. MedRank capability claims reflect the current build (30/30 smoke suite, Playwright voice E2E verified).</p>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="section" id="faq">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow">FAQ</span>
+      <h2>Questions, <span class="grad-text">answered.</span></h2>
+    </div>
+    <div class="faq">
+      <details class="qa reveal" open><summary>What is MedRank AI?</summary><div class="a">MedRank AI is a healthcare hiring OS: it sources or imports CVs, parses them into structured candidate records, scores ATS fit, runs a <b>voice-only adaptive AI interview</b> that builds a structured profile, ranks the Top 10 by <b>Final = 0.4 × ATS + 0.6 × Voice</b>, and adds an optional CRM, client portal and candidate portal — all running on your own server.</div></details>
+      <details class="qa reveal"><summary>How does the voice-only AI interview work?</summary><div class="a">Candidates get a signed link and a voice-only conversation. The AI interviewer greets them, asks four core questions (background &amp; expertise, clinical evidence, compliance &amp; CPD, aspirations &amp; availability) and adapts with up to two follow-up or cross-questions per core — max 10 turns. It acknowledges each answer naturally, transcribes spoken answers with local Whisper/faster-whisper, an OpenAI-compatible STT endpoint or browser speech fallback, scores every answer and builds a profile. There is no typed answer path.</div></details>
+      <details class="qa reveal"><summary>Is this like Begun AI's interview model?</summary><div class="a">We cloned the observable product model of Begun AI (formerly Ethos): a natural voice-only AI interviewer that listens, asks follow-ups based on what the candidate says, builds a structured profile and produces an evaluation with human review. MedRank is independent and uses its own adaptive AI layer (any model or built-in fallback) rather than any third-party vendor service; it is not affiliated with Begun.</div></details>
+      <details class="qa reveal"><summary>Do we need an external LLM or GPU?</summary><div class="a">No. MedRank resolves the AI adaptively: an OpenAI-compatible endpoint, Anthropic or Ollama when configured — otherwise a built-in deterministic interviewer, scorer and profile extractor. The voice-only interview, follow-ups, scoring and profile all work with zero external AI dependencies.</div></details>
+      <details class="qa reveal"><summary>Where is candidate data stored, and is it used to train AI?</summary><div class="a">On your server. Candidate links are HMAC-signed; answers are recorded and transcribed only for the job application, are not used to train any AI model, and a human recruiter reviews the transcript before any decision. Secrets stay server-side; role-based login isolates admin, recruiter and client access.</div></details>
+      <details class="qa reveal"><summary>How is the score calculated?</summary><div class="a"><b>Final = 0.4 × ATS + 0.6 × Voice.</b> ATS scores role, registration, UK experience, salary band and location. Voice uses a transparent rubric: relevance &amp; depth 40, specificity &amp; evidence (named tools, frameworks, numbers, situation-action-result) 30, communication &amp; clarity 20, availability &amp; motivation 10. Every answer shows a score and signal; the voice profile lists named evidence and any gaps.</div></details>
+      <details class="qa reveal"><summary>What does it cost, and is there a commission?</summary><div class="a">1-month pilot £3,999 all-in for 20 candidates. Starter £1,999/mo, Growth £3,999/mo all-in, Enterprise from £7,999/mo (annual). Onboarding £6,999 is waived for the first 10 agencies or annual prepay. There is <b>no placement commission, no success fee and no per-interview fee</b>. AI voice overage is £25 per completed screen, or Unlimited add-on +£1,499/mo.</div></details>
+      <details class="qa reveal"><summary>How fast can we go live?</summary><div class="a">Deployment is designed for 3–5 days with a standard runbook and onboarding checklist. You provide a server/VPS or on-prem machine with Python 3.12 and your client record mapping; we deploy, configure, import sample data and smoke-test with you.</div></details>
+      <details class="qa reveal"><summary>Does it support UAE / Saudi Arabia?</summary><div class="a">The product is live in English today. Gulf localisation is the next product phase: Arabic UI + RTL candidate portal and voice, DHA/DOH/MOHAP/SCFHS/QCHP/NHRA licensing fields, DataFlow/credential checks, Emirates/Saudization (Nitaqat) evidence and local sourcing channels. Ask us about the pilot roadmap for your market.</div></details>
+      <details class="qa reveal"><summary>Which roles does it cover?</summary><div class="a">Healthcare only: Nurses, Doctors, ANPs, Midwives and Care staff / AHPs — with registration fields (NMC/GMC/HCPC) and UK-experience weighting built in. It is not a generic all-industry ATS.</div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FINAL CTA ================= -->
+<section class="section" id="demo">
+  <div class="container">
+    <div class="cta-band reveal">
+      <span class="eyebrow" style="justify-content:center">Ready to see your Top 10?</span>
+      <h2 style="margin-top:14px">Your next shortlist is <span class="grad-text">one conversation away.</span></h2>
+      <p>Book a 20-minute walkthrough. We'll run the ROI calculator live with your numbers and show you the voice-only AI interview, profile and ranked shortlist on real data.</p>
+      <div class="cta-actions">
+        <button class="btn btn-primary btn-lg" type="button" data-open-demo>Book a 20-min demo →</button>
+        <a class="btn btn-ghost btn-lg" href="#roi">Run the ROI calculator</a>
+      </div>
+      <p class="cta-note">1-month pilot £3,999 all-in · 20 candidates · onboarding waived for first 10 agencies · no placement commission</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="#top" aria-label="MedRank AI home">
+          <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 19V11M9.5 19V5M15 19v-7M20.5 19V8"/></svg></span>
+          <span>MedRank <span style="color:#818cf8">AI</span><small>Talent Intelligence</small></span>
+        </a>
+        <p>The healthcare-first AI hiring OS: source, parse, ATS-score, voice-screen with a voice-only adaptive AI interview, rank and place — self-hosted on your servers.</p>
+        <div class="chips" style="margin-top:14px">
+          <span class="chip teal"><span class="dot"></span>Self-hosted</span>
+          <span class="chip">No placement commission</span>
+        </div>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <ul>
+          <li><a href="#voice">Voice-only AI interview</a></li>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#roi">ROI calculator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="#film">Product film (5:11)</a></li>
+          <li><a href="#compare">Why MedRank</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="privacy.html">Privacy &amp; AI transparency</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Talk to us</h4>
+        <ul>
+          <li><a href="mailto:demo@medrank.ai" data-email-link>demo@medrank.ai</a></li>
+          <li><button class="btn btn-primary btn-sm" type="button" data-open-demo style="margin-top:6px">Book a 20-min demo →</button></li>
+          <li><span class="mut">1-month pilot · £3,999 all-in</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 MedRank AI · Healthcare hiring, ranked by AI · Data stays on your server</span>
+      <span>Third-party names and prices are public list-price comparisons; not affiliated. <a href="privacy.html">Privacy &amp; AI transparency</a></span>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= DEMO MODAL ================= -->
+<dialog class="modal" id="demoModal" aria-labelledby="demoTitle">
+  <div class="modal-head">
+    <div>
+      <h3 id="demoTitle">Book a 20-min demo</h3>
+      <p>See the voice-only adaptive AI interview, structured voice profile and ranked shortlist on your data.</p>
+    </div>
+    <button class="x-btn" type="button" data-close-modal aria-label="Close">✕</button>
+  </div>
+  <div class="modal-body">
+    <form class="modal-form" id="demoForm" novalidate>
+      <div class="field"><label for="fName">Name *</label><input id="fName" name="name" type="text" autocomplete="name" required placeholder="Your name"></div>
+      <div class="field"><label for="fEmail">Work email *</label><input id="fEmail" name="email" type="email" autocomplete="email" required placeholder="you@agency.com"></div>
+      <div class="field"><label for="fAgency">Agency / organisation *</label><input id="fAgency" name="agency" type="text" autocomplete="organization" required placeholder="Agency or NHS trust"></div>
+      <div class="field"><label for="fRole">Your role</label><input id="fRole" name="role" type="text" placeholder="Owner / Director / Recruiter"></div>
+      <div class="field"><label for="fPlan">Interested in</label>
+        <select id="fPlan" name="interest">
+          <option value="1-month pilot (£3,999 all-in)">1-month pilot — £3,999 all-in / 20 candidates</option>
+          <option value="Growth — £3,999/mo all-in">Growth — £3,999/mo all-in</option>
+          <option value="Starter — £1,999/mo">Starter — £1,999/mo</option>
+          <option value="Enterprise — from £7,999/mo">Enterprise — from £7,999/mo</option>
+          <option value="Just exploring">Just exploring</option>
+        </select>
+      </div>
+      <div class="field"><label for="fSize">Recruiters / team size</label><input id="fSize" name="size" type="number" min="1" max="5000" placeholder="e.g. 6"></div>
+      <div class="field full"><label for="fMsg">What would you like to see?</label><textarea id="fMsg" name="message" rows="3" placeholder="Roles you recruit, volume of CVs, current ATS, any questions"></textarea></div>
+      <div class="field full">
+        <label class="consent"><input type="checkbox" id="fConsent" name="consent" required> I agree to be contacted about MedRank AI. No spam; unsubscribe any time. See <a href="privacy.html" target="_blank" rel="noopener">Privacy &amp; AI transparency</a>.</label>
+      </div>
+      <input type="hidden" name="utm_source" id="hUtmSource">
+      <input type="hidden" name="utm_medium" id="hUtmMedium">
+      <input type="hidden" name="utm_campaign" id="hUtmCampaign">
+      <input type="hidden" name="referrer" id="hReferrer">
+      <input type="hidden" name="_subject" value="MedRank AI — website demo request">
+      <div class="full modal-actions">
+        <button class="btn btn-primary" type="submit">Send demo request →</button>
+        <a class="btn btn-ghost" id="directEmailBtn" href="mailto:demo@medrank.ai">Email us directly</a>
+        <a class="btn btn-ghost hidden" id="bookingLinkBtn" href="#" target="_blank" rel="noopener">Pick a time instead ↗</a>
+      </div>
+    </form>
+    <div id="formStatus" class="form-status hidden" role="status"></div>
+    <div id="mailtoFallback" class="hidden">
+      <div class="copy-email"><span id="mailtoText"></span><button class="btn btn-teal btn-sm" type="button" id="copyMailtoBtn">Copy</button></div>
+      <p class="form-note">Your email app should open automatically. If it doesn't, copy the text above and send to <a href="mailto:demo@medrank.ai">demo@medrank.ai</a> — or connect a Tally/FormSubmit endpoint in <code>assets/js/config.js</code> to submit without email.</p>
+    </div>
+    <p class="form-note">We reply within one business day. Prefer to read first? <a href="#faq">See the FAQ</a> or <a href="privacy.html">Privacy &amp; AI transparency</a>.</p>
+  </div>
+</dialog>
+
+<!-- ================= VIDEO MODAL ================= -->
+<dialog class="modal wide" id="videoModal" aria-labelledby="videoTitle">
+  <div class="modal-head" style="padding-bottom:10px">
+    <div><h3 id="videoTitle">MedRank AI film</h3><p id="videoSub" class="mut small">Product walkthrough · 5:11</p></div>
+    <button class="x-btn" type="button" data-close-modal aria-label="Close video">✕</button>
+  </div>
+  <div class="video-modal-body">
+    <video id="modalVideo" controls playsinline preload="metadata" poster="assets/img/poster.jpg">
+      <source src="assets/video/film.mp4" type="video/mp4">
+      Your browser can't play this video. <a href="assets/video/film.mp4">Download it here.</a>
+    </video>
+  </div>
+</dialog>
+
+<script src="assets/js/config.js" defer></script>
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>

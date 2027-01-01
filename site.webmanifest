@@ -1,0 +1,13 @@
+{
+  "name": "MedRank AI — Healthcare hiring, ranked by AI",
+  "short_name": "MedRank AI",
+  "description": "Healthcare hiring OS with voice-only adaptive AI interviews, ATS scoring, CRM and portals — self-hosted.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#04060f",
+  "theme_color": "#04060f",
+  "icons": [
+    {"src": "assets/img/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"},
+    {"src": "assets/img/og-image.jpg", "sizes": "1200x630", "type": "image/jpeg"}
+  ]
+}

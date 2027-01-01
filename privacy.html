@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy & AI transparency — MedRank AI</title>
+<meta name="description" content="How MedRank AI handles candidate CVs, voice interview recordings, transcripts, profiles and evaluation data. Self-hosted, not used to train AI models, human review before decisions.">
+<link rel="canonical" href="https://bikere911-debug.github.io/medrank-website/privacy.html">
+<meta name="theme-color" content="#04060f">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<script src="assets/js/flag.js"></script>
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="index.html" aria-label="MedRank AI home">
+      <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 19V11M9.5 19V5M15 19v-7M20.5 19V8"/></svg></span>
+      <span>MedRank <span style="color:#818cf8">AI</span><small>Talent Intelligence</small></span>
+    </a>
+    <div class="nav-actions"><a class="btn btn-ghost btn-sm" href="index.html">← Back to site</a></div>
+  </div>
+</header>
+<main id="main">
+  <section class="page-head">
+    <div class="container">
+      <span class="eyebrow">Privacy &amp; AI transparency</span>
+      <h1>Candidate data stays <span class="grad-text">on your server.</span></h1>
+      <p class="lead">Plain-English summary for candidates, agencies and clients. MedRank AI is self-hosted software: the agency or provider running it controls the data on its own infrastructure.</p>
+    </div>
+  </section>
+  <section class="section tight">
+    <div class="container">
+      <div class="prose">
+        <h2>What the voice interview records</h2>
+        <p>When a candidate takes the voice-only AI interview, their microphone audio is recorded and transcribed to text for the purpose of evaluating that job application. The transcript, per-question scores and a structured voice profile (for example registration, years of experience, clinical settings, named tools/frameworks, compliance evidence and availability) are saved with the candidate record on the recruiter's server.</p>
+        <h2>How it is used</h2>
+        <ul>
+          <li>Only to assess and rank the candidate for the role they applied for.</li>
+          <li>Not used to train any AI model.</li>
+          <li>Not sold, shared or repurposed by MedRank AI — the software runs on the customer's own server.</li>
+          <li>A human recruiter reviews the transcript, profile and scores before any decision that affects the candidate.</li>
+        </ul>
+        <h2>Automated screening and human review</h2>
+        <p>The AI produces a transparent score (Final = 0.4 × ATS + 0.6 × Voice) with per-answer breakdown and visible evidence. It recommends; it does not make the hiring decision. There is no facial analysis and no emotion recognition. Candidates can ask their recruiter for a copy of their interview data or its deletion.</p>
+        <h2>Speech-to-text and AI options</h2>
+        <p>Depending on how the customer configures MedRank, transcription runs locally (Whisper / faster-whisper), through an OpenAI-compatible speech-to-text endpoint, or via the candidate's browser speech recognition. Interview follow-ups, scoring and profile extraction use the configured LLM endpoint when present — or the built-in deterministic fallback with no external AI service at all.</p>
+        <h2>Security</h2>
+        <ul>
+          <li>Candidate interview links are signed with HMAC; tampered or expired links are rejected.</li>
+          <li>Role-based login separates admin, recruiter and client access.</li>
+          <li>Client portal users see only their own organisation's data.</li>
+          <li>Secrets such as proxy credentials or API keys are masked and never exposed in the UI or public API.</li>
+        </ul>
+        <h2>Cookies and analytics</h2>
+        <p>This marketing website uses no advertising cookies. If the operator enables privacy-first analytics (for example Cloudflare Web Analytics), it is aggregate and cookie-free. Demo-request details you submit are used only to respond to your enquiry.</p>
+        <h2>Contact</h2>
+        <p>For privacy, deletion or AI-transparency questions, or to request a copy of candidate interview data, contact <a href="mailto:demo@medrank.ai">demo@medrank.ai</a> or speak to your recruiter.</p>
+        <p class="note">This is a plain-English summary, not legal advice. Customers deploying MedRank AI remain responsible for their own GDPR / data-protection notices and retention policies. Last updated: 1 January 2027.</p>
+        <div class="page-cta">
+          <a class="btn btn-primary" href="index.html#demo">Book a 20-min demo →</a>
+          <a class="btn btn-ghost" href="index.html#voice">See the voice-only interview</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="container footer-bottom" style="border-top:0;margin-top:0;padding-top:0">
+    <span>© 2026 MedRank AI · Healthcare hiring, ranked by AI · Data stays on your server</span>
+    <span><a href="index.html">Home</a> · <a href="index.html#faq">FAQ</a></span>
+  </div>
+</footer>
+</body>
+</html>

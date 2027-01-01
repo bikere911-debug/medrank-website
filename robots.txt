@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /thanks.html
+Sitemap: https://bikere911-debug.github.io/medrank-website/sitemap.xml
