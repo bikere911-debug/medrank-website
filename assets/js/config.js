@@ -8,6 +8,9 @@ window.MEDRANK_CONFIG = {
   // Example: "https://formsubmit.co/ajax/rudradevthacker@gmail.com"
   // Leave empty and the demo form falls back to a pre-filled mailto:email.
   formEndpoint: "",
+  // Optional AI endpoint for grounded answers (POST JSON {query, context:[{title,url,text}]} -> {answer}).
+  // Leave empty to use the built-in on-device grounded retrieval + answer synthesis.
+  aiSearchEndpoint: "",
   whatsapp: "",
   linkedin: "",
   filmUrl: "assets/video/film.mp4",

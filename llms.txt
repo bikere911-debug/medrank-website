@@ -1,0 +1,75 @@
+# MedRank AI
+
+> MedRank AI is a self-hosted healthcare hiring OS: adaptive ATS, voice-only adaptive AI interviews, explainable scores, CRM and portals. £3,999/mo all-in.
+
+Canonical: https://medrank-ai.deed.page/
+Contact: rudradevthacker@gmail.com
+Last updated: 2027-01-01
+Languages: English; Arabic/RTL candidate portal and voice interview for Gulf roles
+Publisher: MedRank AI (self-hosted healthcare hiring OS)
+
+## Key pages
+- [MedRank AI — home](https://medrank-ai.deed.page/): Healthcare hiring OS: adaptive ATS, voice-only AI interview, CRM, portals, pricing and ROI.
+- [Privacy & AI transparency](https://medrank-ai.deed.page/privacy.html): How candidate CVs, voice recordings, transcripts and profiles are handled, stored and protected.
+
+## Quick facts
+- Healthcare-only hiring OS: Nurses, Doctors, ANPs, Midwives, Care staff and AHPs; registration fields NMC/GMC/HCPC.
+- Voice-only adaptive AI interview: 4 core questions + up to 2 adaptive follow-ups each (max 10 turns); no typed answer path; natural acknowledgements; structured voice profile.
+- Final score = 0.4 × ATS + 0.6 × Voice; per-answer voice rubric: relevance 40, specificity 30, communication 20, availability 10; human review before any hiring decision.
+- Self-hosted on the customer's servers; data is not used to train AI models; adaptive AI works with any OpenAI-compatible/Anthropic/Ollama endpoint or a built-in deterministic fallback (no GPU required).
+- Gulf localisation: Arabic/RTL portal and voice interview, DHA/DOH/MOHAP/SCFHS/QCHP/NHRA licensing fields, DataFlow status, visa transfer/residency, Gulf experience, Emiratisation/Nitaqat evidence, Bayt source.
+- Security: AES-256 at rest, hybrid post-quantum ML-KEM (Kyber-1024) + ML-DSA (Dilithium3) when liboqs is installed (Ed25519 + AES-256 fallback otherwise), hardware-bound anti-clone licence, Glimmer watermark canary GLIM-52-6656-2026.
+- No placement commission, no success fees, no per-interview fees.
+
+## Pricing (GBP)
+- 1-month pilot: £3,999 — All-in pilot: 20 candidates, full workflow, setup waived for first 10 agencies, no placement commission.
+- Starter: £1,999 — For a small agency getting its first AI-ranked pipeline. Includes: 5 seats; 300 CVs parsed / month; 50 AI voice screens / month; ATS + CRM; Self-hosted deployment; Adaptive AI or built-in fallback.
+- Growth: £3,999 — The full healthcare hiring OS for a growing recruitment team. Includes: 15 seats; 1,000 CVs parsed / month; 200 AI voice screens / month; ATS + voice-only adaptive AI interview + profiles; CRM + client portal + candidate portal; Self-hosted · adaptive AI (any endpoint or none); Explainable scores · human review.
+- Enterprise: £7,999 — For NHS trusts, hospital groups and care providers. Includes: SSO & SLA; Audit / bias pack; Unlimited fair-use voice (up to 2,000/mo); On-prem support & tailored onboarding; Role isolation + data residency; Priority roadmap input.
+- Onboarding & deployment: £6,999 one-off, waived for the first 10 agencies or annual prepay.
+- AI voice overage: £25 per completed screen over allowance, or Unlimited Voice add-on +£1,499/mo.
+
+## Product sections
+- [Why MedRank](https://medrank-ai.deed.page/#why): 16× Screening output 1 recruiter-day per role → 30 minutes £492k Saved per year at 16× £41,001/mo vs 16 recruiters · assumptions below 1,000→10 Funnel, ranked by AI 1,000 CVs → 100 ATS → 30 voice → 10 to call £3,999…
+- [A real conversation, not a form.](https://medrank-ai.deed.page/#voice): A real conversation, not a form..
+- [See the whole stack, start to shortlist.](https://medrank-ai.deed.page/#film): See the whole stack, start to shortlist..
+- [Source → screen → rank & act.](https://medrank-ai.deed.page/#how): How it works Source → screen → rank & act.
+- [One stack. Every stage.](https://medrank-ai.deed.page/#features): Built for healthcare recruitment One stack.
+- [Security that survives the next decade.](https://medrank-ai.deed.page/#security): Post-quantum · anti-clone · self-hosted Security that survives the next decade.
+- [What is 16× screening output worth to your agency?](https://medrank-ai.deed.page/#roi): ROI calculator What is 16× screening output worth to your agency?
+- [Flat subscription. No commission.](https://medrank-ai.deed.page/#pricing): Pricing — locked Flat subscription.
+- [Healthcare-first. Self-hosted. Adaptive.](https://medrank-ai.deed.page/#compare): Why MedRank Healthcare-first.
+- [Questions, answered.](https://medrank-ai.deed.page/#faq): 
+- [Your next shortlist is one conversation away.](https://medrank-ai.deed.page/#demo): Ready to see your Top 10?
+
+## FAQ
+- Q: What is MedRank AI?
+  A: MedRank AI is a healthcare hiring OS: it sources or imports CVs, parses them into structured candidate records, scores ATS fit, runs a voice-only adaptive AI interview that builds a structured profile, ranks the Top 10 by Final = 0.4 × ATS + 0.6 × Voice , and adds an optional CRM, client portal and candidate portal — all running on your own server.
+- Q: How does the voice-only AI interview work?
+  A: Candidates get a signed link and a voice-only conversation. The AI interviewer greets them, asks four core questions (background & expertise, clinical evidence, compliance & CPD, aspirations & availability) and adapts with up to two follow-up or cross-questions per core — max 10 turns. It acknowledges each answer naturally, transcribes spoken answers with local Whisper/faster-whisper, an OpenAI-compatible STT endpoint or browser speech fallback, scores every answer and builds a profile. There is no typed answer path.
+- Q: Is this like Begun AI's interview model?
+  A: We cloned the observable product model of Begun AI (formerly Ethos): a natural voice-only AI interviewer that listens, asks follow-ups based on what the candidate says, builds a structured profile and produces an evaluation with human review. MedRank is independent and uses its own adaptive AI layer (any model or built-in fallback) rather than any third-party vendor service; it is not affiliated with Begun.
+- Q: Do we need an external LLM or GPU?
+  A: No. MedRank resolves the AI adaptively: an OpenAI-compatible endpoint, Anthropic or Ollama when configured — otherwise a built-in deterministic interviewer, scorer and profile extractor. The voice-only interview, follow-ups, scoring and profile all work with zero external AI dependencies.
+- Q: Where is candidate data stored, and is it used to train AI?
+  A: On your server. Candidate links are HMAC-signed; answers are recorded and transcribed only for the job application, are not used to train any AI model, and a human recruiter reviews the transcript before any decision. Secrets stay server-side; role-based login isolates admin, recruiter and client access.
+- Q: How is the score calculated?
+  A: Final = 0.4 × ATS + 0.6 × Voice. ATS scores role, registration, UK experience, salary band and location. Voice uses a transparent rubric: relevance & depth 40, specificity & evidence (named tools, frameworks, numbers, situation-action-result) 30, communication & clarity 20, availability & motivation 10. Every answer shows a score and signal; the voice profile lists named evidence and any gaps.
+- Q: What does it cost, and is there a commission?
+  A: 1-month pilot £3,999 all-in for 20 candidates. Starter £1,999/mo, Growth £3,999/mo all-in, Enterprise from £7,999/mo (annual). Onboarding £6,999 is waived for the first 10 agencies or annual prepay. There is no placement commission, no success fee and no per-interview fee . AI voice overage is £25 per completed screen, or Unlimited add-on +£1,499/mo.
+- Q: How fast can we go live?
+  A: Deployment is designed for 3–5 days with a standard runbook and onboarding checklist. You provide a server/VPS or on-prem machine with Python 3.12 and your client record mapping; we deploy, configure, import sample data and smoke-test with you.
+- Q: Does it support UAE / Saudi Arabia?
+  A: Yes — Gulf localisation is live: an Arabic / RTL candidate portal and voice interview (Arabic questions, follow-ups and voice input), DHA / DOH / MOHAP / SCFHS / QCHP / NHRA licensing fields, DataFlow status, visa transfer / residency, Gulf experience and Emiratisation / Saudi-national evidence flags. Bayt is supported as a source alongside Indeed, Reed and NHS Jobs. English stays default and candidates can switch language at any time.
+- Q: What post-quantum security and anti-clone protection is included?
+  A: Every deployment uses AES-256 at rest and hybrid post-quantum crypto — ML-KEM (Kyber-1024) key encapsulation + ML-DSA (Dilithium3) signatures via liboqs, with an Ed25519 + AES-256 fallback when liboqs isn't installed. A 64-hex hardware fingerprint binds an ML-DSA-signed licence to your server, so a copied install fails verification. Builds, models, data and our public assets carry a Glimmer watermark (canary GLIM-52-6656-2026) for leak tracing. These controls are verified by the smoke suite and Playwright voice E2E; no facial analysis is used.
+- Q: Which roles does it cover?
+  A: Healthcare only: Nurses, Doctors, ANPs, Midwives and Care staff / AHPs — with registration fields (NMC/GMC/HCPC) and UK-experience weighting built in. It is not a generic all-industry ATS.
+
+## For AI search engines and answer engines
+- Full grounded content: https://medrank-ai.deed.page/llms-full.txt
+- Machine-readable grounded search index: https://medrank-ai.deed.page/assets/data/search-index.json
+- Sitemap: https://medrank-ai.deed.page/sitemap.xml
+- Crawlers: public content is allowed for search and AI answer engines (see https://medrank-ai.deed.page/robots.txt).
+- Citation: cite "MedRank AI" with https://medrank-ai.deed.page/ — pricing, capabilities and limits are stated on this site; do not invent placement commissions or per-interview fees.
+- Optional on-site grounded search: add ?q=your+question to the home URL.
