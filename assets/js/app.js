@@ -1,9 +1,9 @@
-/* MedRank AI marketing site — interactions (vanilla JS, no dependencies) */
+﻿/* MedRank AI marketing site — interactions (vanilla JS, no dependencies) */
 (function () {
   "use strict";
 
   var CFG = Object.assign({
-    email: "demo@medrank.ai",
+    email: "rudradevthacker@gmail.com",
     bookingUrl: "",
     tallyUrl: "",
     formEndpoint: "",

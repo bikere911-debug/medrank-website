@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -8,6 +8,8 @@
 <meta name="keywords" content="healthcare recruitment software, AI ATS healthcare, voice-only AI interview, nursing recruitment AI, NMC GMC HCPC screening, healthcare recruitment CRM, self-hosted AI hiring, Begun-style AI interview, MedRank AI">
 <link rel="canonical" href="https://bikere911-debug.github.io/medrank-website/">
 <meta name="theme-color" content="#04060f">
+<meta name="medrank-watermark" content="GLIM-52-6656-2026">
+<meta name="medrank-security" content="AES-256 · PQC ML-KEM/ML-DSA hybrid · hardware anti-clone · Glimmer watermark">
 <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
 <link rel="apple-touch-icon" href="assets/img/og-image.jpg">
 <link rel="manifest" href="site.webmanifest">
@@ -24,6 +26,7 @@
 <meta name="twitter:description" content="Voice-only adaptive AI interview + ATS + CRM + portals. Self-hosted on your servers. £3,999/mo all-in, no placement commission.">
 <meta name="twitter:image" content="https://bikere911-debug.github.io/medrank-website/assets/img/og-image.jpg">
 <script src="assets/js/flag.js"></script>
+<script src="assets/js/watermark.js" defer></script>
 <link rel="stylesheet" href="assets/css/styles.css">
 <script type="application/ld+json">
 {
@@ -35,7 +38,7 @@
       "url": "https://bikere911-debug.github.io/medrank-website/",
       "logo": "https://bikere911-debug.github.io/medrank-website/assets/img/logo.svg",
       "description": "Healthcare-first AI hiring OS: sourcing, ATS, voice-only adaptive AI interviews, CRM and portals — self-hosted.",
-      "email": "demo@medrank.ai"
+      "email": "rudradevthacker@gmail.com"
     },
     {
       "@type": "SoftwareApplication",
@@ -56,7 +59,9 @@
         {"@type": "Question", "name": "How does the voice-only AI interview work?", "acceptedAnswer": {"@type": "Answer", "text": "Candidates speak their answers — there is no typed answer box. The AI interviewer greets the candidate, asks four core questions and adapts with up to two follow-up or cross-questions per core (max 10 turns), then transcribes the conversation, scores every answer and builds a structured voice profile. A human recruiter reviews before any decision."}},
         {"@type": "Question", "name": "Do we need an external LLM or GPU?", "acceptedAnswer": {"@type": "Answer", "text": "No. MedRank resolves adaptively: any OpenAI-compatible endpoint, Anthropic or Ollama when configured, otherwise a built-in deterministic interviewer, scorer and profile extractor. Speech-to-text can be local Whisper/faster-whisper, an OpenAI-compatible endpoint, or browser speech recognition as a voice-only fallback."}},
         {"@type": "Question", "name": "Where does candidate data live?", "acceptedAnswer": {"@type": "Answer", "text": "On your own server. Candidate links are HMAC-signed, answers are recorded and transcribed only for the application, never used to train AI models, and a human recruiter reviews the transcript before decisions."}},
-        {"@type": "Question", "name": "What does MedRank cost?", "acceptedAnswer": {"@type": "Answer", "text": "1-month pilot £3,999 all-in for 20 candidates. Starter £1,999/mo, Growth £3,999/mo all-in, Enterprise from £7,999/mo (annual). Onboarding £6,999 is waived for the first 10 agencies or annual prepay. No placement commission, no success fees, no per-interview fees. AI voice overage is £25 per completed screen, or Unlimited add-on +£1,499/mo."}}
+        {"@type": "Question", "name": "What does MedRank cost?", "acceptedAnswer": {"@type": "Answer", "text": "1-month pilot £3,999 all-in for 20 candidates. Starter £1,999/mo, Growth £3,999/mo all-in, Enterprise from £7,999/mo (annual). Onboarding £6,999 is waived for the first 10 agencies or annual prepay. No placement commission, no success fees, no per-interview fees. AI voice overage is £25 per completed screen, or Unlimited add-on +£1,499/mo."}},
+        {"@type": "Question", "name": "Does MedRank support UAE and Saudi Arabia?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Gulf localisation includes an Arabic/RTL candidate portal and voice interview, DHA/DOH/MOHAP/SCFHS/QCHP/NHRA licensing fields, DataFlow status, visa transfer and residency, Gulf experience and Emiratisation/Saudi-national evidence flags, with Bayt as a supported source."}},
+        {"@type": "Question", "name": "What post-quantum security and anti-clone protection is included?", "acceptedAnswer": {"@type": "Answer", "text": "AES-256 at rest plus hybrid post-quantum crypto: ML-KEM (Kyber-1024) key encapsulation and ML-DSA (Dilithium3) signatures via liboqs, with Ed25519/AES-256 fallback. A 64-hex hardware fingerprint binds an ML-DSA-signed licence to the server, so cloned installs fail verification. Builds, models and data carry a Glimmer watermark canary GLIM-52-6656-2026."}}
       ]
     }
   ]
@@ -76,6 +81,7 @@
       <a href="#why">Why MedRank</a>
       <a href="#voice">Voice interview</a>
       <a href="#how">How it works</a>
+      <a href="#security">Security</a>
       <a href="#pricing">Pricing</a>
       <a href="#faq">FAQ</a>
     </nav>
@@ -92,6 +98,7 @@
     <a href="#voice">Voice interview</a>
     <a href="#film">Film</a>
     <a href="#how">How it works</a>
+    <a href="#security">Security</a>
     <a href="#pricing">Pricing</a>
     <a href="#faq">FAQ</a>
     <button class="btn btn-primary" type="button" data-open-demo>Book a 20-min demo →</button>
@@ -126,6 +133,8 @@
         <span class="chip teal"><span class="dot"></span>Self-hosted · your data</span>
         <span class="chip">Voice-only adaptive interview</span>
         <span class="chip">Any model — or none</span>
+        <span class="chip">Post-quantum secure · anti-clone</span>
+        <span class="chip">English + Arabic voice portal</span>
         <span class="chip">No placement commission</span>
         <span class="chip">No per-interview fees</span>
       </div>
@@ -306,9 +315,11 @@
       <article class="feature reveal d2"><span class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19V5M4 19h16M8 15l3-4 3 3 5-7"/></svg></span><h3>Explainable ranking</h3><p>Final = 0.4 × ATS + 0.6 × Voice. Every point is visible — per-answer voice scores, matched signals and profile evidence.</p></article>
       <article class="feature reveal d3"><span class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><h3>CRM + PSL</h3><p>Client cards with open roles, preferred supplier lists, placements, revenue and each client's Top 3 candidates.</p></article>
       <article class="feature reveal"><span class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 4v6c0 5-3.5 7.5-8 8-4.5-.5-8-3-8-8V7l8-4z"/></svg></span><h3>Client portal</h3><p>Dedicated own-data-only portal for clients: their roles, placements and shortlisted candidates — never another client's data.</p></article>
-      <article class="feature reveal d1"><span class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span><h3>Secure by design</h3><p>Role-based login (admin / recruiter / client), HMAC-signed candidate links, masked secrets, AES-256, PQC keys and watermark checks.</p></article>
+      <article class="feature reveal d1"><span class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span><h3>Secure by design</h3><p>Role-based login (admin / recruiter / client), HMAC-signed candidate links, masked secrets, client data isolation and audit trail.</p></article>
       <article class="feature reveal d2"><span class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/><circle cx="12" cy="12" r="3"/></svg></span><h3>Adaptive AI — no lock-in</h3><p>Auto-detects an OpenAI-compatible endpoint, Anthropic or Ollama — or runs the built-in deterministic fallback. Zero external AI required.</p></article>
       <article class="feature reveal d3"><span class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M4 9h16M9 20V9"/></svg></span><h3>Candidate portal</h3><p>A signed, tamper-proof link to a voice-only conversation: no installation, no typing — just speak and get a fair, transparent screen.</p></article>
+      <article class="feature reveal"><span class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.7 4 5.7 4 9s-1.4 6.3-4 9c-2.6-2.7-4-5.7-4-9s1.4-6.3 4-9z"/></svg></span><h3>Gulf-ready · Arabic/RTL</h3><p>Arabic RTL candidate portal and voice interview, DHA / DOH / MOHAP / SCFHS / QCHP / NHRA licensing fields, DataFlow status, visa transfer and Emiratisation / Nitaqat evidence.</p></article>
+      <article class="feature reveal d1"><span class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 4v6c0 5-3.5 7.5-8 8-4.5-.5-8-3-8-8V7l8-4z"/><path d="M9 12l2 2 4-4"/></svg></span><h3>Post-quantum + anti-clone</h3><p>AES-256 at rest, ML-KEM (Kyber-1024) + ML-DSA (Dilithium3) hybrid keys with Ed25519/AES fallback, hardware-bound anti-clone licence and Glimmer watermarking.</p></article>
     </div>
 
     <div class="shots-grid">
@@ -321,6 +332,24 @@
         <figcaption class="cap"><b>CRM + PSL</b><span>Clients, roles, placements</span></figcaption>
       </figure>
     </div>
+  </div>
+</section>
+
+<!-- ================= SECURITY ================= -->
+<section class="section tight" id="security">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Post-quantum · anti-clone · self-hosted</span>
+      <h2>Security that survives <span class="grad-text">the next decade.</span></h2>
+      <p class="lead">MedRank pairs AES-256 with post-quantum ML-KEM / ML-DSA keys, binds each deployment to its hardware with an ML-DSA-signed licence, and watermarks builds, models and data with Glimmer. Copy it, and the fingerprint no longer matches.</p>
+    </div>
+    <div class="features">
+      <article class="feature reveal"><span class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3 4h-6l3-4zM5 6h14v7c0 5-4.5 8-7 9-2.5-1-7-4-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><h3>Post-quantum encryption</h3><p>ML-KEM (Kyber-1024) key encapsulation + ML-DSA (Dilithium3) signatures in hybrid mode, AES-256 at rest, crypto-agile config and signed AI prompt/model assets. Ed25519 + AES-256 fallback keeps everything working without liboqs.</p></article>
+      <article class="feature reveal d1"><span class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg></span><h3>Anti-clone hardware licence</h3><p>A 64-hex hardware fingerprint (host + machine + NIC + CPU) binds an ML-DSA-signed licence to your server. A cloned deployment fails verification; no shared secret ships in the client.</p></article>
+      <article class="feature reveal d2"><span class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l7 3v6c0 4.5-3 7-7 9-4-2-7-4.5-7-9V6l7-3z"/><path d="M12 8v5M12 16h.01"/></svg></span><h3>Glimmer watermarking</h3><p>Owner key + canary <b style="color:#c7d2fe">GLIM-52-6656-2026</b> embedded across model, build and data layers for leak tracing. Website, film assets, docs and outreach carry the canary too.</p></article>
+      <article class="feature reveal d3"><span class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><h3>Verified &amp; auditable</h3><p>AES encrypt/decrypt, ML-KEM/ML-DSA keypair, hardware fingerprint and watermark canary are covered in the smoke suite; HMAC-signed candidate links, masked secrets, role isolation and audit trails are built in.</p></article>
+    </div>
+    <p class="disclaimer"><b>Notes:</b> PQC uses Open Quantum Safe ML-KEM / ML-DSA when installed, with a hybrid Ed25519 + AES-256 fallback otherwise. These are defence-in-depth controls verified by tests — no system is “unhackable”. The public website carries the Glimmer watermark <code>GLIM-52-6656-2026</code> and an anti-frame check.</p>
   </div>
 </section>
 
@@ -461,9 +490,11 @@
         <tbody>
           <tr><th scope="row">Deployment &amp; data</th><td class="medrank">Self-hosted on your servers · live in days</td><td>Cloud, 3–6 month rollout</td><td>Cloud SaaS</td><td>Cloud with per-interview fees</td></tr>
           <tr><th scope="row">Price</th><td class="medrank">From £3,999/mo all-in · pilot £3,999 / 20 candidates</td><td>Public list prices often $25k–$100k+/yr</td><td>Seat costs, AI add-ons extra</td><td>Per-interview / per-seat fees</td></tr>
-          <tr><th scope="row">Healthcare-native scoring</th><td class="medrank yes">NMC / GMC / HCPC · UK experience · salary band · NHS PSL</td><td>Generic, needs heavy config</td><td>Keyword matching</td><td>Generic rubric</td></tr>
-          <tr><th scope="row">Voice interview</th><td class="medrank"><span class="yes">Voice-only, adaptive follow-ups + structured profile</span></td><td>Static or optional add-on</td><td>Not included</td><td>Static question bank; no profile</td></tr>
+          <tr><th scope="row">Healthcare-native scoring</th><td class="medrank yes">NMC / GMC / HCPC · UK experience · UK + Gulf: DHA/DOH/MOHAP/SCFHS/QCHP/NHRA · DataFlow</td><td>Generic, needs heavy config</td><td>Keyword matching</td><td>Generic rubric</td></tr>
+          <tr><th scope="row">Voice interview</th><td class="medrank"><span class="yes">Voice-only, adaptive follow-ups + structured profile · English + Arabic (RTL)</span></td><td>Static or optional add-on</td><td>Not included</td><td>Static question bank; no profile</td></tr>
           <tr><th scope="row">Explainable score</th><td class="medrank yes">0.4 × ATS + 0.6 × Voice · per-answer breakdown + profile evidence</td><td>Often custom / opaque</td><td>Rules only</td><td>Scorecard, rarely itemised</td></tr>
+          <tr><th scope="row">Post-quantum security</th><td class="medrank yes">AES-256 + ML-KEM (Kyber-1024) / ML-DSA (Dilithium3) hybrid, Ed25519/AES fallback</td><td>Rarely offered</td><td>Not offered</td><td>Not offered</td></tr>
+          <tr><th scope="row">Anti-clone &amp; watermark</th><td class="medrank yes">Hardware-bound ML-DSA licence + Glimmer watermark canary</td><td>Vendor accounts only</td><td>Not offered</td><td>Not offered</td></tr>
           <tr><th scope="row">No placement commission</th><td class="medrank yes">Flat subscription only · no success fees · no per-interview fees</td><td>Platform fee + implementation</td><td>Seat fees</td><td>Per-interview fees</td></tr>
           <tr><th scope="row">AI requirement</th><td class="medrank yes">Any LLM/STT endpoint — or built-in fallback, no GPU required</td><td>Vendor cloud AI only</td><td>Limited or none</td><td>Vendor cloud AI only</td></tr>
         </tbody>
@@ -489,7 +520,8 @@
       <details class="qa reveal"><summary>How is the score calculated?</summary><div class="a"><b>Final = 0.4 × ATS + 0.6 × Voice.</b> ATS scores role, registration, UK experience, salary band and location. Voice uses a transparent rubric: relevance &amp; depth 40, specificity &amp; evidence (named tools, frameworks, numbers, situation-action-result) 30, communication &amp; clarity 20, availability &amp; motivation 10. Every answer shows a score and signal; the voice profile lists named evidence and any gaps.</div></details>
       <details class="qa reveal"><summary>What does it cost, and is there a commission?</summary><div class="a">1-month pilot £3,999 all-in for 20 candidates. Starter £1,999/mo, Growth £3,999/mo all-in, Enterprise from £7,999/mo (annual). Onboarding £6,999 is waived for the first 10 agencies or annual prepay. There is <b>no placement commission, no success fee and no per-interview fee</b>. AI voice overage is £25 per completed screen, or Unlimited add-on +£1,499/mo.</div></details>
       <details class="qa reveal"><summary>How fast can we go live?</summary><div class="a">Deployment is designed for 3–5 days with a standard runbook and onboarding checklist. You provide a server/VPS or on-prem machine with Python 3.12 and your client record mapping; we deploy, configure, import sample data and smoke-test with you.</div></details>
-      <details class="qa reveal"><summary>Does it support UAE / Saudi Arabia?</summary><div class="a">The product is live in English today. Gulf localisation is the next product phase: Arabic UI + RTL candidate portal and voice, DHA/DOH/MOHAP/SCFHS/QCHP/NHRA licensing fields, DataFlow/credential checks, Emirates/Saudization (Nitaqat) evidence and local sourcing channels. Ask us about the pilot roadmap for your market.</div></details>
+      <details class="qa reveal"><summary>Does it support UAE / Saudi Arabia?</summary><div class="a">Yes — Gulf localisation is live: an <b>Arabic / RTL candidate portal and voice interview</b> (Arabic questions, follow-ups and voice input), <b>DHA / DOH / MOHAP / SCFHS / QCHP / NHRA</b> licensing fields, DataFlow status, visa transfer / residency, Gulf experience and Emiratisation / Saudi-national evidence flags. Bayt is supported as a source alongside Indeed, Reed and NHS Jobs. English stays default and candidates can switch language at any time.</div></details>
+      <details class="qa reveal"><summary>What post-quantum security and anti-clone protection is included?</summary><div class="a">Every deployment uses <b>AES-256 at rest</b> and hybrid <b>post-quantum crypto</b> — ML-KEM (Kyber-1024) key encapsulation + ML-DSA (Dilithium3) signatures via liboqs, with an Ed25519 + AES-256 fallback when liboqs isn't installed. A 64-hex hardware fingerprint binds an ML-DSA-signed licence to your server, so a copied install fails verification. Builds, models, data and our public assets carry a <b>Glimmer watermark</b> (canary GLIM-52-6656-2026) for leak tracing. These controls are verified by the smoke suite and Playwright voice E2E; no facial analysis is used.</div></details>
       <details class="qa reveal"><summary>Which roles does it cover?</summary><div class="a">Healthcare only: Nurses, Doctors, ANPs, Midwives and Care staff / AHPs — with registration fields (NMC/GMC/HCPC) and UK-experience weighting built in. It is not a generic all-industry ATS.</div></details>
     </div>
   </div>
@@ -525,6 +557,8 @@
         <p>The healthcare-first AI hiring OS: source, parse, ATS-score, voice-screen with a voice-only adaptive AI interview, rank and place — self-hosted on your servers.</p>
         <div class="chips" style="margin-top:14px">
           <span class="chip teal"><span class="dot"></span>Self-hosted</span>
+          <span class="chip">Post-quantum secure</span>
+          <span class="chip">Anti-clone · Glimmer watermark</span>
           <span class="chip">No placement commission</span>
         </div>
       </div>
@@ -542,6 +576,7 @@
         <h4>Resources</h4>
         <ul>
           <li><a href="#film">Product film (5:11)</a></li>
+          <li><a href="#security">Security &amp; anti-clone</a></li>
           <li><a href="#compare">Why MedRank</a></li>
           <li><a href="#faq">FAQ</a></li>
           <li><a href="privacy.html">Privacy &amp; AI transparency</a></li>
@@ -550,14 +585,14 @@
       <div>
         <h4>Talk to us</h4>
         <ul>
-          <li><a href="mailto:demo@medrank.ai" data-email-link>demo@medrank.ai</a></li>
+          <li><a href="mailto:rudradevthacker@gmail.com" data-email-link>rudradevthacker@gmail.com</a></li>
           <li><button class="btn btn-primary btn-sm" type="button" data-open-demo style="margin-top:6px">Book a 20-min demo →</button></li>
           <li><span class="mut">1-month pilot · £3,999 all-in</span></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 MedRank AI · Healthcare hiring, ranked by AI · Data stays on your server</span>
+      <span>© 2026 MedRank AI · Healthcare hiring, ranked by AI · Data stays on your server · PQC + anti-clone · Glimmer watermark <span title="Glimmer watermark canary">GLIM-52-6656-2026</span></span>
       <span>Third-party names and prices are public list-price comparisons; not affiliated. <a href="privacy.html">Privacy &amp; AI transparency</a></span>
     </div>
   </div>
@@ -599,14 +634,14 @@
       <input type="hidden" name="_subject" value="MedRank AI — website demo request">
       <div class="full modal-actions">
         <button class="btn btn-primary" type="submit">Send demo request →</button>
-        <a class="btn btn-ghost" id="directEmailBtn" href="mailto:demo@medrank.ai">Email us directly</a>
+        <a class="btn btn-ghost" id="directEmailBtn" href="mailto:rudradevthacker@gmail.com">Email us directly</a>
         <a class="btn btn-ghost hidden" id="bookingLinkBtn" href="#" target="_blank" rel="noopener">Pick a time instead ↗</a>
       </div>
     </form>
     <div id="formStatus" class="form-status hidden" role="status"></div>
     <div id="mailtoFallback" class="hidden">
       <div class="copy-email"><span id="mailtoText"></span><button class="btn btn-teal btn-sm" type="button" id="copyMailtoBtn">Copy</button></div>
-      <p class="form-note">Your email app should open automatically. If it doesn't, copy the text above and send to <a href="mailto:demo@medrank.ai">demo@medrank.ai</a> — or connect a Tally/FormSubmit endpoint in <code>assets/js/config.js</code> to submit without email.</p>
+      <p class="form-note">Your email app should open automatically. If it doesn't, copy the text above and send to <a href="mailto:rudradevthacker@gmail.com">rudradevthacker@gmail.com</a> — or connect a Tally/FormSubmit endpoint in <code>assets/js/config.js</code> to submit without email.</p>
     </div>
     <p class="form-note">We reply within one business day. Prefer to read first? <a href="#faq">See the FAQ</a> or <a href="privacy.html">Privacy &amp; AI transparency</a>.</p>
   </div>

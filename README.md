@@ -1,6 +1,6 @@
-# MedRank AI — Marketing Website
+﻿# MedRank AI — Marketing Website
 
-Static marketing site for **MedRank AI** — the self-hosted healthcare hiring OS: sourcing, adaptive CV parsing, ATS scoring, a voice-only adaptive AI interview, structured voice profiles, CRM, client portal and candidate portal.
+Static marketing site for **MedRank AI** — the self-hosted healthcare hiring OS: sourcing, adaptive CV parsing, ATS scoring, a voice-only adaptive AI interview (English + Arabic/RTL), structured voice profiles, Gulf licensing/DataFlow/localisation fields, CRM, client portal and candidate portal — with post-quantum-ready security (ML-KEM/ML-DSA hybrid or Ed25519/AES fallback), hardware anti-clone licensing and Glimmer watermarking.
 
 - Pure HTML/CSS/JS — no build step, no external fonts, no trackers.
 - Deploy to any static host (GitHub Pages, Cloudflare Pages, Netlify).
@@ -11,6 +11,9 @@ Static marketing site for **MedRank AI** — the self-hosted healthcare hiring O
 - **Copy / pricing / FAQ:** edit `index.html`.
 - **Styling:** `assets/css/styles.css`.
 - **Media:** `assets/video/film.mp4` (5:11 product film), voice-only interview clips, screenshots in `assets/img/shots/`.
+
+## Security & anti-clone
+All pages carry the Glimmer watermark canary `GLIM-52-6656-2026` (`meta` + `assets/js/watermark.js` anti-frame check), a post-quantum + anti-clone section, and film/clip metadata. Claims are honest: ML-KEM Kyber-1024 + ML-DSA Dilithium3 when liboqs is available, Ed25519 + AES-256 fallback otherwise; AES-256 at rest, hardware-fingerprint anti-clone licence.
 
 ## Privacy
 Candidate interview data is recorded/transcribed only for the job application, is not used to train AI models, and a human recruiter reviews before decisions. See `privacy.html`.

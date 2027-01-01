@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -7,8 +7,10 @@
 <meta name="description" content="How MedRank AI handles candidate CVs, voice interview recordings, transcripts, profiles and evaluation data. Self-hosted, not used to train AI models, human review before decisions.">
 <link rel="canonical" href="https://bikere911-debug.github.io/medrank-website/privacy.html">
 <meta name="theme-color" content="#04060f">
+<meta name="medrank-watermark" content="GLIM-52-6656-2026">
 <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
 <script src="assets/js/flag.js"></script>
+<script src="assets/js/watermark.js" defer></script>
 <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
@@ -53,10 +55,12 @@
           <li>Client portal users see only their own organisation's data.</li>
           <li>Secrets such as proxy credentials or API keys are masked and never exposed in the UI or public API.</li>
         </ul>
+        <h2>Encryption, post-quantum &amp; anti-clone</h2>
+        <p>Data at rest is encrypted with AES-256. MedRank uses hybrid post-quantum cryptography — ML-KEM (Kyber-1024) key encapsulation and ML-DSA (Dilithium3) signatures via liboqs, with an Ed25519 + AES-256 fallback when liboqs is not installed — in a crypto-agile configuration. Each deployment is bound to a 64-hex hardware fingerprint through an ML-DSA-signed licence, so copied installations fail verification. Builds, models, data and the public MedRank website and media carry a Glimmer watermark (canary <code>GLIM-52-6656-2026</code>) for leak tracing. These controls are defence-in-depth, verified in the smoke suite and voice E2E — no system is claimed to be unhackable.</p>
         <h2>Cookies and analytics</h2>
         <p>This marketing website uses no advertising cookies. If the operator enables privacy-first analytics (for example Cloudflare Web Analytics), it is aggregate and cookie-free. Demo-request details you submit are used only to respond to your enquiry.</p>
         <h2>Contact</h2>
-        <p>For privacy, deletion or AI-transparency questions, or to request a copy of candidate interview data, contact <a href="mailto:demo@medrank.ai">demo@medrank.ai</a> or speak to your recruiter.</p>
+        <p>For privacy, deletion or AI-transparency questions, or to request a copy of candidate interview data, contact <a href="mailto:rudradevthacker@gmail.com">rudradevthacker@gmail.com</a> or speak to your recruiter.</p>
         <p class="note">This is a plain-English summary, not legal advice. Customers deploying MedRank AI remain responsible for their own GDPR / data-protection notices and retention policies. Last updated: 1 January 2027.</p>
         <div class="page-cta">
           <a class="btn btn-primary" href="index.html#demo">Book a 20-min demo →</a>
@@ -68,7 +72,7 @@
 </main>
 <footer class="footer">
   <div class="container footer-bottom" style="border-top:0;margin-top:0;padding-top:0">
-    <span>© 2026 MedRank AI · Healthcare hiring, ranked by AI · Data stays on your server</span>
+    <span>© 2026 MedRank AI · Healthcare hiring, ranked by AI · Data stays on your server · PQC + anti-clone · Glimmer watermark GLIM-52-6656-2026</span>
     <span><a href="index.html">Home</a> · <a href="index.html#faq">FAQ</a></span>
   </div>
 </footer>
